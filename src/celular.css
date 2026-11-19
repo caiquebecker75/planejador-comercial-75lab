@@ -1,44 +1,41 @@
-/* ===== celular e tablet estreito: telas empilhadas, sem escala e sem rolagem lateral ===== */
-html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:var(--paper)}
-.cel #wrap{position:static;overflow:visible;background:none}
-.cel #stage{position:static;width:auto;height:auto;margin:0;transform:none!important;overflow:visible}
-.cel .tela{position:relative;inset:auto;opacity:1;visibility:visible;transform:none;filter:none;transition:none;padding:24px 20px 34px;min-height:0;overflow:hidden}
-.cel .tela::before,.cel .grao,.cel #topoBt,.cel #rodape,.cel #cursor,.cel #anel,.cel #fala,.cel #fio,.cel .clique,.cel .forma,.cel .pino,.cel .zoom{display:none!important}
-.cel .anima{opacity:1;transform:none;transition:none}
-.cel img{max-width:100%;height:auto}
-/* tudo que era posicionado no palco vira fluxo */
-.cel .tela>*,.cel .vir-txt,.cel .vir-num,.cel .ved-g,.cel .dst-l,.cel .obs-arq,.cel .obs-txt,.cel .met-g,
-.cel .prd-esq,.cel .prd-img,.cel .dl-g,.cel .dl-gov,.cel .srv-g,.cel .srv-prova,.cel .prv-g,
-.cel .inv-g,.cel .inv-anc,.cel .plt-g,.cel .fim-g,.cel .rodape-inst,.cel .fonte,.cel .eop{
-  position:static!important;inset:auto!important;width:auto!important;max-width:100%!important;margin-left:0;margin-right:0}
-.cel .marcas{position:static;height:auto;margin-bottom:16px;flex-wrap:wrap;gap:8px}
-.cel h1{font-size:40px!important;width:auto!important;margin:12px 0 14px!important}
-.cel h2{font-size:30px!important;width:auto!important;margin:0 0 14px!important}
-.cel .lead{font-size:17px;max-width:100%;width:auto!important}
-.cel .eop,.cel .fonte{margin-top:18px}
+/* ===== celular: abaixo de 900 px o deck vira uma página que rola ===== */
+.cel #wrap{position:static;overflow:visible}
+.cel #stage{position:static;width:100%;height:auto;margin:0;transform:none!important}
+.cel #fio,.cel #topoBt,.cel #rodape,.cel #wipe,.cel #faixas,.cel #cursor,.cel #anel,.cel .forma{display:none!important}
+.cel body{overflow:auto}
+.cel html,.cel body{height:auto;overflow:auto}
+.cel .tela{position:relative;inset:auto;min-height:auto;opacity:1;visibility:visible;transform:none;filter:none;
+  padding:34px 20px 40px;display:block;transition:none}
+.cel .tela .marcas{position:static;margin-bottom:22px;height:auto;flex-wrap:wrap;gap:10px}
+.cel .tl,.cel .tl.larga,.cel .tl.estreita{max-width:none;gap:20px;align-items:stretch}
+.cel .cab{text-align:left;align-items:flex-start;max-width:none}
+.cel h1,.cel .capa-h{font-size:40px;text-align:left}
+.cel h2{font-size:30px}
+.cel .lead,.cel .capa-l{font-size:16px;max-width:none;text-align:left}
+.cel .an,.cel .rev>*{opacity:1!important;transform:none!important;filter:none!important}
+.cel .vitrine{width:100%;height:150px}
+
+/* grades viram uma coluna */
+.cel .req,.cel .tira,.cel .par2,.cel .prova-g,.cel .crits,.cel .passo-g,.cel .gif-par,.cel .provas,.cel .prv-n{grid-template-columns:1fr;display:grid;gap:14px}
+.cel .sim{grid-template-columns:1fr;display:grid;gap:14px}
+.cel .logos{grid-template-columns:repeat(3,1fr)}
+.cel .flx,.cel .bas,.cel .conx{display:flex;flex-direction:column;gap:14px}
+.cel .bas .tubo{display:none}
+.cel .conx .lin::after,.cel .conx .lin::before{display:none}
+.cel .conx .meio{order:-1}
+.cel .tmp{grid-template-columns:1fr;gap:16px}
+.cel .tmp::before{display:none}
+.cel .arq{flex-wrap:wrap;gap:12px}
+.cel .arq .f{width:calc(50% - 6px);animation:none}
+.cel .provas{border:0}
+.cel .provas div{border-right:0;border-bottom:2px solid var(--linha);padding:12px 0}
+.cel .gif{box-shadow:5px 5px 0 rgba(5,5,5,.2)}
+.cel .lupa,.cel .ponteiro,.cel .gif .vivo{display:none}
+.cel .mira{border-width:2px}
+.cel .term{font-size:11.5px;padding:14px}
 .cel .eop{font-size:15px}
-.cel .fonte{font-size:11px;opacity:.6}
-/* grades viram pilha */
-.cel .ved-g,.cel .dst-l,.cel .met-g,.cel .srv-g,.cel .prv-g,.cel .inv-g,.cel .plt-g,.cel .fim-g,.cel .dl-g,.cel .dl-gov,.cel .srv-prova{
-  display:grid!important;grid-template-columns:1fr!important;gap:16px!important}
-.cel .met-g li,.cel .srv-g li{min-height:0}
-.cel .vir-num{margin-top:26px}
-.cel .vir-num b{font-size:110px!important;margin-bottom:10px}
-.cel .vir-num div{display:block}
-.cel .vir-num i{display:block;margin-bottom:6px}
-.cel .obs-arq{margin:20px 0}
-.cel .obs-arq>div{margin-left:0!important}
-.cel .obs-txt{font-size:18px;margin-top:18px}
-.cel .prd-esq .etq{margin-top:18px;display:inline-flex}
-.cel .prd-img{margin-top:20px}
-.cel .prv-term pre{font-size:12px;padding:14px}
-.cel .prv-lado .logos{grid-template-columns:repeat(3,1fr)}
-.cel .dst-val b{font-size:44px}
-.cel .mapa{margin-top:20px}
-.cel .mapa th:nth-child(2),.cel .mapa td:nth-child(2){display:none}
-.cel .mapa td{font-size:15px}
-.cel .rodape-inst{display:block!important;border-top:2px solid rgba(5,5,5,.2);padding-top:14px;margin-top:22px}
-.cel .rodape-inst small{display:block;text-align:left;margin-top:12px;max-width:100%}
-/* a maquete rola na horizontal, sem espremer a tabela */
-.cel .shot img{min-width:0}
-.cel .crit b{font-size:17px}
+.cel .fonte{text-align:left}
+.cel .soma{position:static}
+.cel .explorador{grid-template-columns:1fr}
+.cel .req .it{min-height:0}
+.cel .req .it .ia{width:40px;height:40px}

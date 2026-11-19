@@ -1,80 +1,69 @@
-# Planejador de Cenários Comercial · apresentação comercial da 75 LAB
+# Deck comercial · Planejador de Cenários Comercial (75 LAB)
 
-Deck HTML de 13 telas que vende **a plataforma e os serviços da 75 LAB** para a
-área comercial e de trade de uma indústria de bens de consumo.
+Apresentação em HTML, no molde dos decks da 75 LAB, para vender a plataforma
+**e** os serviços da agência em cima do tema JBP.
 
-**No ar:** https://projetos.75lab.com.br/planejador-comercial-75lab/
+Ao vivo: <https://projetos.75lab.com.br/planejador-comercial-75lab/>
+Resumo de uma página: <https://projetos.75lab.com.br/planejador-comercial-75lab/resumo.html>
 
-## O método por trás da estrutura
+## Versão 3 (19/11/2026): visual, não textual
 
-A versão 2 foi remontada em cima de pesquisa de venda de tecnologia e serviços
-(Andy Raskin, April Dunford, Challenger, Gap Selling, Command of the Message,
-Great Demo!, Gong Labs, Forrester). As regras que mandam aqui:
+A v2 era um deck de texto. A v3 troca texto por peça visual em toda tela:
 
-- **abre com a virada do mercado, nunca com a agência** (Raskin; Gong mostra
-  correlação negativa entre falar de si e avançar o negócio);
-- **vencedores e perdedores** antes da solução, para o status quo virar risco;
-- **terra prometida** descrita como a rotina do cliente, sem citar o produto;
-- **tela real antes da funcionalidade**, começando pelo resultado final
-  ("do the last thing first", Great Demo!; "upside-down demo", Gong);
-- **prova depois da história** (prova social cedo derruba fechamento);
-- **preço no fim, do mais caro para o mais barato** (experimento INSEAD/Zuora:
-  Best-Better-Good rendeu +10,8% de receita);
-- **piloto pago com critério de sucesso e de fracasso escritos antes do dia 1**,
-  com a taxa creditada no contrato;
-- **última tela é plano de ação**, com marco, dono e prazo dos dois lados;
-- até ~30 palavras por tela, título em frase afirmativa, uma ideia por tela,
-  9 minutos de apresentação (Gong: 9,1 min nos negócios ganhos, 11,4 nos perdidos).
+- **infográficos desenhados**: as oito perguntas do JBP, o fluxo indústria ⟷ varejo,
+  a pilha de arquivos de hoje (Excel, PDF, WhatsApp, e-mail) e a base única com três saídas;
+- **bloco de conexões**: cada pergunta do JBP ligada, por um fio animado, à tela do sistema
+  que responde a ela;
+- **quadros reais da plataforma animados em laço** ("gifs"): a navegação com ponteiro,
+  o recálculo quando um preço muda (com lupa sobre os KPIs) e a verba fechando o gap;
+- **simulador de investimento**: o cliente inclui e tira itens na tela e a conta muda na hora;
+- **movimento de entrada e de saída** em cada objeto, no espírito das páginas da Apple:
+  nada aparece de uma vez, nada sai de uma vez;
+- **ícones animados** desenhados em SVG, com laço infinito.
 
-A skill `/deck-comercial-75lab` guarda esse método inteiro, com fontes.
+Layout: nenhuma coordenada absoluta. Toda tela é uma coluna central que se centraliza
+na altura e na largura, com gap entre os blocos. É o que garante que não exista
+sobreposição e que os parágrafos respirem.
 
-## Estrutura
+## As 15 telas
 
-Fio no topo: A virada → O destino → A plataforma → O time → O começo.
+| # | Tela | O que ela resolve |
+|---|------|-------------------|
+| 01 | O JBP não cabe mais numa planilha | nomeia a mudança, com a plataforma aparecendo |
+| 02 | JBP é um acordo, não um arquivo | define o objetivo do JBP |
+| 03 | As oito perguntas | o que todo JBP precisa ter |
+| 04 | Cinco arquivos, nenhuma versão | como isso vive hoje |
+| 05 | Uma base, três decisões | a virada |
+| 06 | Cada pergunta tem uma tela | o encaixe requisito ⟶ sistema |
+| 07 | Um clique por pergunta | é simples de mexer |
+| 08 | Digitou aqui, mudou ali | o recálculo ao vivo |
+| 09 | Os dois lados da mesa | o diferencial |
+| 10 | Dezesseis telas | o conjunto |
+| 11 | A prova é o seu número batendo | o teste de fidelidade |
+| 12 | A 75 LAB entra junto | os serviços |
+| 13 | Simulador de investimento | preço, mexível na frente do cliente |
+| 14 | O piloto de 30 dias | como começa, com critério de fracasso |
+| 15 | O próximo passo | plano de ação D+2 a D+42 |
 
-| # | Tela | Papel na venda |
-|---|---|---|
-| 01 | A virada | Nomeia a mudança e ancora num número |
-| 02 | Dois jeitos de fechar o ano | Vencedores e perdedores, status quo como risco |
-| 03 | O destino | A rotina nova, sem falar de produto |
-| 04 | O obstáculo | As cinco bases que não se falam, em imagem |
-| 05 | O método | Base, acordo e execução: o mapa mental |
-| 06 | A tela do resultado | Print real: alertas antes de assinar |
-| 07 | O momento de trabalho | Print real: célula amarela e faixa de gôndola |
-| 08 | Os dois lados da mesa | Prints reais: margem do varejo e sobra da indústria |
-| 09 | O time junto | Os quatro serviços da 75 LAB em volta da plataforma |
-| 10 | A prova | O teste de fidelidade e a carteira de clientes |
-| 11 | Investimento | Três faixas, serviços e o piloto de entrada |
-| 12 | O piloto de 30 dias | Critério de sucesso, de fracasso e crédito |
-| 13 | Próximo passo | Uma ação só e o plano de ação com datas |
-
-## Como mexer
+## Montar e conferir
 
 ```bash
-python3 fonte/build.py        # monta index.html, assets/deck.css e deck.js a partir de src/
+python3 fonte/build.py                      # monta index.html, assets/deck.css e deck.js
+bash fonte/sincronizar.sh <pasta da prévia>  # a prévia local não alcança /Volumes
+node fonte/sobreposicao.mjs http://localhost:8777/ fotos   # confere texto sobre texto
 ```
 
-Telas em `src/sNN-*.html`; estilos em `src/base.css` (identidade), `src/mock.css`
-(moldura de print e maquete), `src/telas.css` (layout tela a tela) e
-`src/celular.css`. Navegação em `src/deck.js`. O build avisa se entrar travessão.
-As telas antigas (versão 1, com maquete desenhada) estão em `src/velho/`.
+Atalhos na apresentação: setas navegam, `M` abre o sumário, `N` mostra o roteiro de fala,
+`?pdf` congela as animações para exportar.
 
-Conferir sobreposição de texto ao vivo:
+## De onde vêm as imagens
 
-```bash
-fonte/sincronizar.sh <pasta>
-node fonte/sobreposicao.mjs http://localhost:4790/ <pasta de fotos>
-```
+Os prints e os quadros animados saíram da plataforma de verdade
+(repositório `be2win-planejador`), com a base do cliente trocada por um portfólio
+fictício e a interface neutralizada. O passo a passo está em `fonte/demo/LEIAME.md`.
+Nenhum nome, marca ou rede real aparece.
 
-## Prints da plataforma
+## Valores
 
-Os prints em `assets/shots/` são da plataforma real rodando, com a base do
-cliente trocada por um portfólio fictício. O passo a passo está em
-`fonte/demo/LEIAME.md`. **Nunca rodar build ou deploy da plataforma com a base
-saneada no diretório.**
-
-## Observações
-
-- Os valores da tela 11 são **referência comercial** e precisam de confirmação
-  antes de virar proposta formal.
-- Zero travessão, por regra da casa.
+Os números das telas 13 e 14 são **referência para dimensionar a conversa**, não proposta
+formal. A proposta depende do número de clientes, de SKUs e das fontes que entram na base.

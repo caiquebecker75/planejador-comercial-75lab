@@ -6,7 +6,7 @@
 <title>75 LAB · Planejador de Cenários Comercial</title>
 <meta name="description" content="A plataforma da 75 LAB para planejamento comercial entre indústria e varejo: volume, preço, verbas, estoque e margem dos dois lados da mesa, por SKU e por estado, em cenários que você compara antes de assinar.">
 <meta name="robots" content="noindex">
-<meta name="versao" id="versaoDeck" content="20261119104005">
+<meta name="versao" id="versaoDeck" content="20261119112207">
 <script>
 (function(){var v=document.getElementById('versaoDeck').content;
 fetch('versao.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=(n||'').trim();
@@ -16,7 +16,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/deck.css?v=20261119104005">
+<link rel="stylesheet" href="assets/deck.css?v=20261119112207">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -27,552 +27,291 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
 </svg>
 <div id="wrap"><div id="stage">
 
-  <!-- 01 · capa -->
-  <section class="tela capa" data-titulo="Capa" data-capitulo="Abertura">
-    <div class="forma circ" style="left:1080px;top:520px"></div>
-    <div class="forma quad" style="left:905px;top:150px"></div>
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"><span class="pr">Plataforma</span></div></div>
-    <div class="cp-txt">
-      <span class="eyebrow anima"><b>(Plataforma)</b> Planejador de Cenários Comercial</span>
-      <h1 class="anima d1">O plano comercial sai da planilha <em>e entra no ar.</em></h1>
-      <p class="lead anima d2">Volume, preço, verba, estoque e margem no mesmo lugar, calculando os dois lados da mesa a cada cenário.</p>
-      <button class="botao anima d3 seta" data-ir="1">Começar</button>
+  <!-- 01 · a virada: nomeia a mudança, não a empresa -->
+  <section class="tela capa vir" data-titulo="A virada" data-capitulo="Abertura">
+    <div class="forma circ" style="left:1120px;top:560px"></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div></div>
+    <div class="vir-txt">
+      <span class="eyebrow anima"><b>(A virada)</b> Negociação entre indústria e varejo</span>
+      <h1 class="anima d1">O JBP deixou de caber <em>numa reunião.</em></h1>
+      <p class="lead anima d2">Virou uma operação de dados: dezenas de clientes, doze meses, duas áreas investindo no mesmo ponto de venda.</p>
     </div>
-    <div class="cp-chips anima d4"><span>Sob medida</span><span>Base harmonizada</span><span>Os dois lados da mesa</span><span>No ar em 4 semanas</span></div>
-    <div class="cp-app anima d3">
-      <div class="app">
-        <div class="barra"><i></i><i></i><i></i><u>planejador.suaempresa.com.br</u></div>
-        <div class="app-corpo">
-          <div class="app-rail">
-            <div class="marca"><b>75</b><span>Planejador</span></div>
-            <div class="rh">Plano</div>
-            <div class="ri on">Resumo executivo</div>
-            <div class="ri">Sellout e preços</div>
-            <div class="ri">Sell-in por SKU</div>
-            <div class="ri">Recomposição</div>
-            <div class="rh">Negociação</div>
-            <div class="ri">Verbas contratuais</div>
-            <div class="ri">Trade marketing</div>
-            <div class="rh">Resultado</div>
-            <div class="ri">Varejo</div>
-            <div class="ri">Indústria</div>
-            <div class="ri">Dashboards</div>
-          </div>
-          <div class="app-main">
-            <div class="app-top">
-              <h4>Resumo executivo</h4>
-              <div class="sub">Plano comercial 2027: consolidação de todas as seções</div>
-              <div class="kpis">
-                <div class="kpi"><span>Sell-in líquido</span><b>R$ 48,2 mi</b><i>+6,4% vs 2026</i></div>
-                <div class="kpi"><span>Verba total</span><b>R$ 5,91 mi</b><i>12,3% do líquido</i></div>
-                <div class="kpi"><span>Margem do varejo</span><b class="bom">28,7%</b><i>front + verbas</i></div>
-                <div class="kpi"><span>Sobra da indústria</span><b class="bom">R$ 9,4 mi</b><i>19,5%</i></div>
-              </div>
-            </div>
-            <div class="app-cont">
-              <table class="gd">
-                <tr><th class="esq">Linha do plano</th><th>Jan</th><th>Fev</th><th>Mar</th><th>Abr</th><th>Mai</th><th class="gr">Total ano</th></tr>
-                <tr class="tot"><td class="esq">Sell-in bruto</td><td>3.902</td><td>3.744</td><td>4.188</td><td>4.021</td><td>4.330</td><td class="div">52.418</td></tr>
-                <tr><td class="esq">Descontos e verbas</td><td class="ruim">468</td><td class="ruim">449</td><td class="ruim">503</td><td class="ruim">483</td><td class="ruim">520</td><td class="div ruim">5.914</td></tr>
-                <tr><td class="esq">Sell-in líquido</td><td>3.434</td><td>3.295</td><td>3.685</td><td>3.538</td><td>3.810</td><td class="div">46.504</td></tr>
-                <tr><td class="esq">Volume (caixas)</td><td class="inp pisca">31.400</td><td class="inp">30.100</td><td class="inp">33.700</td><td class="inp">32.300</td><td class="inp">34.800</td><td class="div">424.900</td></tr>
-                <tr class="tot"><td class="esq">Sobra da indústria</td><td>717</td><td>688</td><td>770</td><td>739</td><td>796</td><td class="div">9.406</td></tr>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="vir-num anima d3">
+      <b><span data-conta="23">23</span></b>
+      <div><i>dias</i><span>é o atraso com que o sell-out do varejo chega. Quando a leitura fica pronta, o mês seguinte já está correndo.</span></div>
     </div>
-    <p class="fonte">Telas desenhadas para esta apresentação, com números fictícios. A plataforma roda com a base de sell-in e a tabela de preços do cliente.</p>
-    <aside class="roteiro" hidden>Esta é a plataforma de planejamento comercial da 75 LAB. Ela nasceu de uma necessidade concreta: a negociação anual entre indústria e varejo é decidida em planilha, e a margem só aparece no fechamento. O que vamos mostrar é a mesma conta que o time já confia, viva, na nuvem, calculando os dois lados da mesa a cada cenário. A apresentação segue um fio simples: o objetivo, por que agora, a ideia, como funciona e como implantamos.</aside>
+    <p class="fonte">Relato de times de trade e comercial de indústria de bens de consumo em conversas da 75 LAB, 2026.</p>
+    <aside class="roteiro" hidden>Antes de falar de qualquer ferramenta: o que mudou. O JBP deixou de caber numa reunião. Virou uma operação de dados, com dezenas de clientes, doze meses de calendário e duas áreas, trade e comercial, investindo no mesmo ponto de venda. E tem um número que explica a dificuldade: o sell-out do varejo chega cerca de vinte e três dias depois. Quando a leitura fica pronta, o mês seguinte já está correndo.</aside>
   </section>
 
-  <!-- 02 · quem é a 75 LAB (molde da casa) -->
-  <section class="tela escuro q-dif" data-tela="75lab" data-titulo="Quem é a 75 LAB" data-capitulo="Abertura">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(00)</b> Quem é a 75 LAB</span></div>
-    <h2 class="anima">Não somos uma software house. Somos gente de trade <em>que construiu o sistema que faltava.</em></h2>
-    <div class="modelos anima d1">
-      <div class="mod trad"><span class="q-eb">Como a conta é feita hoje</span><div class="seq"><span>Planilha</span><span>Versão nova</span><span>E-mail</span><span class="x">Margem no escuro</span></div></div>
-      <div class="mod lab"><span class="q-eb">Como a 75 LAB entrega</span><div class="seq"><span>Intenção</span><span>Imersão</span><span>Modelo</span><span>Plataforma</span><span class="ok">Resultado</span></div></div>
+  <!-- 02 · vencedores e perdedores -->
+  <section class="tela claro ved" data-parte="1" data-titulo="Dois jeitos de fechar o ano" data-capitulo="1 · A virada">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(01)</b> A virada</span></div>
+    <h2 class="anima">Dois times fecham o mesmo acordo. <em>Só um consegue defender o número em dezembro.</em></h2>
+    <div class="ved-g">
+      <div class="col ganha anima d1">
+        <span class="q-eb">Quem negocia com base auditável</span>
+        <ul>
+          <li>Chega na reunião com o cenário pronto e responde na hora</li>
+          <li>Troca espaço na gôndola por contrapartida registrada</li>
+          <li>Corrige o plano no mês, não no fechamento do ano</li>
+        </ul>
+      </div>
+      <div class="col perde anima d2">
+        <span class="q-eb">Quem negocia pelo fechamento</span>
+        <ul>
+          <li>Aperta a mão num percentual e perde o acordo no tático</li>
+          <li>Paga duas vezes pelo mesmo cliente, trade e comercial</li>
+          <li>Descobre a margem real quando o ano já acabou</li>
+        </ul>
+      </div>
     </div>
-    <div class="pilares-q anima d2">
-      <div><i>01</i><b>Dos dois lados do balcão</b><p>Os sócios vieram do varejo e da indústria. A conta da negociação a gente já fez na mão, com o comprador do outro lado.</p></div>
-      <div><i>02</i><b>Trade que executa</b><p>Estratégia, design e produção de ponto de venda. A plataforma nasceu dentro de projetos reais, não em laboratório.</p></div>
-      <div><i>03</i><b>Produto próprio</b><p>Time de produto e engenharia na casa. Nada de licença de terceiro revendida com a nossa marca.</p></div>
-      <div><i>04</i><b>Fidelidade ao número</b><p>O motor replica a planilha de origem célula a célula, e um teste confere 1.945 números a cada publicação.</p></div>
+    <p class="eop anima d3"><b>Em outras palavras</b>A diferença entre os dois não é esforço. É ter, ou não, um lugar onde a conta existe inteira.</p>
+    <aside class="roteiro" hidden>Dois times fecham o mesmo acordo, com a mesma verba. Um chega na reunião com o cenário pronto, troca espaço por contrapartida registrada e corrige o plano no mês. O outro aperta a mão num percentual, perde o acordo no tático, às vezes paga duas vezes pelo mesmo cliente, porque trade e comercial investem separado, e só descobre a margem real quando o ano acabou. A diferença entre os dois não é esforço, é ter um lugar onde a conta existe inteira.</aside>
+  </section>
+
+  <!-- 03 · a terra prometida: o estado final, sem produto -->
+  <section class="tela lime dst" data-parte="2" data-titulo="O destino" data-capitulo="2 · O destino">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(02)</b> O destino</span></div>
+    <h2 class="anima">O pedido do comprador sai da reunião <em>com o número do lado.</em></h2>
+    <p class="lead anima d1">Toda negociação do ano fechada com a margem dos dois lados na tela, a contrapartida registrada e um plano que a loja consegue executar.</p>
+    <ol class="dst-l anima d2">
+      <li><i>01</i><b>Decidir na hora</b><span>O que o comprador pediu vira cenário e sai com o resultado ao lado, na própria reunião.</span></li>
+      <li><i>02</i><b>Defender com dado</b><span>Cada real de verba com contrapartida escrita e o efeito dela no volume e na margem.</span></li>
+      <li><i>03</i><b>Corrigir no mês</b><span>O desvio aparece quando ainda dá para agir, não no fechamento do ano.</span></li>
+    </ol>
+    <p class="eop anima d3"><b>Em outras palavras</b>Não é fazer mais análise. É chegar com a análise pronta na hora em que a decisão acontece.</p>
+    <aside class="roteiro" hidden>O destino é esse: o pedido do comprador sai da reunião com o número do lado. Toda negociação fechada com a margem dos dois lados na tela, a contrapartida registrada e um plano que a loja consegue executar. São três coisas: decidir na hora, porque o que o comprador pediu vira cenário na própria reunião; defender com dado, porque cada real de verba tem contrapartida escrita; e corrigir no mês, porque o desvio aparece enquanto ainda dá para agir.</aside>
+  </section>
+
+  <!-- 04 · o obstáculo, em imagem -->
+  <section class="tela papel obs" data-parte="2" data-titulo="O obstáculo" data-capitulo="2 · O destino">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(02)</b> O destino</span></div>
+    <h2 class="anima">No caminho tem cinco arquivos <em>que não se falam.</em></h2>
+    <div class="obs-arq anima d1">
+      <div class="a1"><b>sellin_2026.xlsx</b><span>meses na linha</span></div>
+      <div class="a2"><b>estoque_filiais.xls</b><span>sem código de produto</span></div>
+      <div class="a3"><b>sellout_rede.csv</b><span>chega 23 dias depois</span></div>
+      <div class="a4"><b>tabela_precos.pdf</b><span>duas versões no e-mail</span></div>
+      <div class="a5"><b>verbas_trade.xlsx</b><span>o comercial tem a dele</span></div>
     </div>
-    <div class="provas anima d3">
-      <div><b><span data-conta="95">95</span>%</b><span>dos projetos aprovados</span></div>
+    <p class="obs-txt anima d2">O mesmo produto escrito de cinco formas, em cinco bases, sem um código que amarre. É por isso que a conta só fecha no fim do ano.</p>
+    <p class="eop anima d3"><b>Em outras palavras</b>O obstáculo não é a planilha. É a base que nunca foi conciliada.</p>
+    <aside class="roteiro" hidden>No caminho entre a reunião e o número tem cinco arquivos que não se falam. O sell-in com os meses na linha, o estoque sem código de produto, o sell-out da rede que chega vinte e três dias depois, a tabela de preços em duas versões e a planilha de verbas do trade, enquanto o comercial tem a dele. O mesmo produto escrito de cinco formas, sem um código que amarre. O obstáculo não é a planilha. É a base que nunca foi conciliada.</aside>
+  </section>
+
+  <!-- 05 · o método em três blocos -->
+  <section class="tela escuro met" data-parte="2" data-titulo="O método" data-capitulo="2 · O destino">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(02)</b> O destino</span></div>
+    <h2 class="anima">Três blocos resolvem: <em>a base, o acordo e a execução.</em></h2>
+    <ol class="met-g anima d1">
+      <li><i>01</i><svg class="ico"><use href="#i-caixa"/></svg><b>A base</b><p>Sell-in, estoque, sell-out e tabela conciliados por código, num lugar só.</p><u>Sem isso, nada do resto é confiável</u></li>
+      <li><i>02</i><svg class="ico"><use href="#i-aperto"/></svg><b>O acordo</b><p>O cenário que você leva para a mesa, com margem dos dois lados e contrapartida por SKU.</p><u>É aqui que a verba é decidida</u></li>
+      <li><i>03</i><svg class="ico"><use href="#i-ciclo"/></svg><b>A execução</b><p>A alavanca na loja, o alerta no mês e a revisão que corrige o plano.</p><u>É aqui que o acordo vira volume</u></li>
+    </ol>
+    <p class="eop anima d2"><b>Em outras palavras</b>Plataforma resolve o segundo bloco. Sozinha, ela não resolve o primeiro nem o terceiro.</p>
+    <aside class="roteiro" hidden>São três blocos. A base: sell-in, estoque, sell-out e tabela conciliados por código, num lugar só. Sem isso, nada do resto é confiável. O acordo: o cenário que você leva para a mesa, com a margem dos dois lados e a contrapartida por SKU. É aqui que a verba é decidida. E a execução: a alavanca na loja, o alerta no mês e a revisão que corrige o plano. É aqui que o acordo vira volume. Guardem esse mapa, porque é importante: plataforma resolve o segundo bloco. Sozinha, ela não resolve o primeiro nem o terceiro.</aside>
+  </section>
+
+  <!-- 06 · tela real 1: o resultado primeiro -->
+  <section class="tela claro prd prd-a" data-parte="3" data-titulo="A tela do resultado" data-capitulo="3 · A plataforma">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(03)</b> A plataforma</span></div>
+    <div class="prd-esq">
+      <h2 class="anima">É isso que a sua diretoria <em>abre na segunda-feira.</em></h2>
+      <p class="lead anima d1">A primeira tela não mostra o plano. Mostra onde ele está furado, com produto e mês escritos.</p>
+      <ul class="prd-l anima d2">
+        <li><b>1</b><div>Ruptura, verba acima do gap e cobertura alta, nominais, antes de assinar.</div></li>
+      </ul>
+      <span class="etq anima d3">Tela real da plataforma</span>
+    </div>
+    <div class="prd-img anima d1">
+      <div class="shot"><div class="barra"><i></i><i></i><i></i><u>planejador · resumo executivo</u></div><img src="assets/shots/01-resumo.jpg" alt="Resumo executivo com indicadores do ano e alertas de ruptura, recomposição e cobertura" data-amplia="assets/shots/01-resumo.jpg"><span class="zoom">clique para ampliar</span><span class="pino p1" aria-hidden="true">1</span></div>
+    </div>
+    <p class="fonte">Tela da plataforma em operação, com a base do cliente trocada por um portfólio fictício.</p>
+    <aside class="roteiro" hidden>Essa é a primeira tela que a liderança abre. E ela não mostra o plano bonito: mostra onde ele está furado. Risco de ruptura com produto e mês escritos, verba acima do gap de preço, cobertura de estoque alta. Tudo isso lido a cada tecla digitada, antes de a negociação ser assinada.</aside>
+  </section>
+
+  <!-- 07 · tela real 2: o momento de trabalho -->
+  <section class="tela papel prd prd-b" data-parte="3" data-titulo="O momento de trabalho" data-capitulo="3 · A plataforma">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(03)</b> A plataforma</span></div>
+    <div class="prd-esq">
+      <h2 class="anima">Muda o pedido de um SKU <em>e a conta inteira se move.</em></h2>
+      <p class="lead anima d1">O comprador pede mais volume com desconto. Você digita, e a margem dos dois lados responde na hora.</p>
+      <ul class="prd-l anima d2">
+        <li><b>1</b><div>Amarelo é o que o seu time digita. O resto é conta.</div></li>
+        <li><b>2</b><div>A faixa de gôndola do SKU fica do lado: furou o mínimo, a tela avisa.</div></li>
+        <li><b>3</b><div>Doze meses do plano, SKU a SKU, recalculando o ano inteiro.</div></li>
+      </ul>
+    </div>
+    <div class="prd-img anima d1">
+      <div class="shot"><div class="barra"><i></i><i></i><i></i><u>planejador · sellout e preços · preço por SKU</u></div><img src="assets/shots/40-preco-sku.jpg" alt="Preço regular por SKU e por mês, com células de digitação em amarelo e a faixa de gôndola ao lado" data-amplia="assets/shots/40-preco-sku.jpg"><span class="zoom">clique para ampliar</span><span class="pino p1" aria-hidden="true">1</span><span class="pino p2" aria-hidden="true">2</span><span class="pino p3" aria-hidden="true">3</span></div>
+    </div>
+    <p class="fonte">Tela da plataforma em operação, com a base do cliente trocada por um portfólio fictício.</p>
+    <aside class="roteiro" hidden>Esse é o momento de trabalho. O comprador pede mais volume com desconto. Você digita na célula amarela, que é o que o time edita, e o resto é conta: preço regular, preço promocional, participação em promoção, SKU a SKU. O total do ano e o efeito por estado recalculam juntos, na hora, com a margem dos dois lados.</aside>
+  </section>
+
+  <!-- 08 · tela real 3: os dois lados e o registro -->
+  <section class="tela escuro prd prd-c" data-parte="3" data-titulo="Os dois lados da mesa" data-capitulo="3 · A plataforma">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(03)</b> A plataforma</span></div>
+    <h2 class="anima">A margem que ele defende e a sobra que você precisa, <em>no mesmo cenário.</em></h2>
+    <div class="dl-g">
+      <figure class="anima d1"><div class="shot"><div class="barra"><i></i><i></i><i></i><u>margem do varejo · por categoria</u></div><img src="assets/shots/43-cockpit.jpg" alt="Cockpit de margem do varejo por categoria, comparando margem e meta" data-amplia="assets/shots/43-cockpit.jpg"><span class="zoom">ampliar</span></div><figcaption>Categoria a categoria, quanto falta para a meta de margem do comprador.</figcaption></figure>
+      <figure class="anima d2"><div class="shot"><div class="barra"><i></i><i></i><i></i><u>rentabilidade da indústria</u></div><img src="assets/shots/35-industria.jpg" alt="Rentabilidade da indústria: sell-in líquido menos verbas, mercadoria e custo logístico" data-amplia="assets/shots/35-industria.jpg"><span class="zoom">ampliar</span></div><figcaption>Sell-in líquido menos verbas, mercadoria e custo logístico: o que sobra para você.</figcaption></figure>
+    </div>
+    <div class="dl-gov anima d3">
+      <div class="shot mini"><img src="assets/shots/11-registro.jpg" alt="Registro de alterações: quem mexeu, quando e de quanto para quanto" data-amplia="assets/shots/11-registro.jpg"></div>
+      <p><b>E tudo que muda fica registrado.</b>Quem mexeu, quando e de quanto para quanto. Trade vê a verba de trade, vendas vê a dela, a liderança vê o total.</p>
+    </div>
+    <p class="fonte">Telas da plataforma em operação, com a base do cliente trocada por um portfólio fictício.</p>
+    <aside class="roteiro" hidden>Aqui está o que nenhuma planilha de um lado só entrega: a margem que o comprador defende e a sobra que a sua diretoria cobra, calculadas no mesmo cenário, com o custo de servir daquele cliente dentro. E tudo que muda fica registrado: quem mexeu, quando e de quanto para quanto. Trade vê a verba de trade, vendas vê a dela, a liderança vê o total.</aside>
+  </section>
+
+  <!-- 09 · os serviços como parte do resultado -->
+  <section class="tela claro srv" data-parte="4" data-titulo="O time junto" data-capitulo="4 · O time">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> O time</span></div>
+    <h2 class="anima">Plataforma sozinha não fecha JBP. <em>A 75 LAB entra junto.</em></h2>
+    <ol class="srv-g anima d1">
+      <li><i>Uma vez</i><b>Base única</b><p>As cinco fontes conciliadas por código, com EAN e conversões.</p><u>O entregável é seu, mesmo se parar aqui</u></li>
+      <li><i>Por cliente</i><b>Playbook de negociação</b><p>Meta quebrada em SKU e mês, contrapartidas e calendário, em uma página.</p><u>O que você leva para a mesa</u></li>
+      <li><i>Por campanha</i><b>Ativação no PDV</b><p>Ponto extra, tabloide, degustação e material, com projeto executivo de produção.</p><u>O que faz o sell-out acontecer</u></li>
+      <li><i>Todo mês</i><b>Ritual de revisão</b><p>A reunião que lê os alertas, decide o ajuste e registra a decisão.</p><u>O que mantém o acordo vivo</u></li>
+    </ol>
+    <div class="srv-prova anima d2">
+      <div><b><span data-conta="15">15</span> anos</b><span>nos dois lados do balcão, varejo e indústria</span></div>
       <div><b><span data-conta="15000">15000</span>+</b><span>pontos de venda positivados</span></div>
-      <div><b>+<span data-conta="15">15</span></b><span>anos no trade, dos dois lados</span></div>
-      <div><b><span data-conta="1945">1945</span></b><span>números conferidos por publicação</span></div>
+      <div><b><span data-conta="95">95</span>%</b><span>dos projetos aprovados pelo cliente</span></div>
     </div>
-    <aside class="roteiro" hidden>Antes da plataforma, quem somos. A 75 LAB é uma aceleradora de trade: estratégia, design e produção de ponto de venda. Os sócios vieram dos dois lados do balcão, varejo e indústria, e já fizeram na mão a conta que esse sistema faz agora. O produto é nosso, com time de engenharia na casa, e tem uma regra inegociável: o motor replica a planilha de origem célula a célula, e um teste automático confere mil novecentos e quarenta e cinco números a cada publicação. Se um divergir, a publicação falha.</aside>
+    <p class="eop anima d3"><b>Em outras palavras</b>Você não compra uma licença e descobre sozinho como usar. Compra a conta montada e o time que roda ela com você.</p>
+    <aside class="roteiro" hidden>Uma plataforma sozinha não fecha JBP. Por isso a 75 LAB entra junto, em quatro frentes. A base única, uma vez, com as cinco fontes conciliadas por código: esse entregável é do cliente, mesmo que ele pare aí. O playbook de negociação, um por cliente, com a meta quebrada em SKU e mês e as contrapartidas em uma página. A ativação no ponto de venda, por campanha, que é o que faz o sell-out acontecer. E o ritual mensal de revisão, que é o que mantém o acordo vivo. São quinze anos dos dois lados do balcão, mais de quinze mil pontos de venda positivados e noventa e cinco por cento dos projetos aprovados.</aside>
   </section>
 
-  <!-- 03 · autoridade: onde a 75 LAB já senta -->
-  <section class="tela claro q-cli" data-titulo="Onde já estamos" data-capitulo="Abertura">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(00)</b> Onde já estamos</span></div>
-    <h2 class="anima">A plataforma nasceu na mesa de negociação, <em>não no laboratório.</em></h2>
-    <p class="lead anima d1">Trabalhamos a gôndola e o plano comercial de indústrias e redes que disputam as mesmas negociações que você disputa.</p>
-    <div class="logos anima d2">
-      <div><img src="assets/clientes/seara.png" alt="Seara"></div><div><img src="assets/clientes/lactalis.png" alt="Lactalis"></div><div><img src="assets/clientes/parmalat.png" alt="Parmalat"></div><div><img src="assets/clientes/3coracoes.png" alt="3 Corações"></div><div><img src="assets/clientes/hersheys.png" alt="Hershey’s"></div><div><img src="assets/clientes/unilever.png" alt="Unilever"></div><div><img src="assets/clientes/pedigree.png" alt="Pedigree"></div><div><img src="assets/clientes/whiskas.png" alt="Whiskas"></div><div><img src="assets/clientes/premierpet.png" alt="PremieR Pet"></div>
-      <div><img src="assets/clientes/petz.png" alt="Petz"></div><div><img src="assets/clientes/boticario.png" alt="O Boticário"></div><div><img src="assets/clientes/eudora.png" alt="Eudora"></div><div><img src="assets/clientes/dpsp.png" alt="DPSP"></div><div><img src="assets/clientes/drogasp.png" alt="Drogaria São Paulo"></div><div><img src="assets/clientes/evino.png" alt="Evino"></div><div><img src="assets/clientes/grand-cru.png" alt="Grand Cru"></div><div><img src="assets/clientes/consul.png" alt="Consul"></div><div><img src="assets/clientes/madalena.png" alt="Madalena"></div>
-    </div>
-    <div class="fatos anima d3">
-      <div><span class="q-eb">A operação que já roda na plataforma</span><b>15 categorias e 123 SKUs</b><p>Hierarquia completa do cliente, de categoria a produto, com quatro anos comparáveis na mesma tela.</p></div>
-      <div><span class="q-eb">O que ela substituiu</span><b>11 abas de planilha</b><p>Um arquivo que vivia em versões por e-mail virou um ambiente com login, cenário salvo e registro de alteração.</p></div>
-      <div><span class="q-eb">O que não muda</span><b>A sua conta</b><p>Nenhuma fórmula nova: o motor copia a lógica que o seu time já defende na reunião.</p></div>
-    </div>
-    <p class="fonte">Carteira 75 LAB de 2025 e 2026 em projetos de trade marketing e ponto de venda. Números da operação atualmente no ar na plataforma.</p>
-    <aside class="roteiro" hidden>A plataforma nasceu na mesa de negociação. Esses são clientes que a 75 LAB já atendeu em trade marketing e ponto de venda, indústria e varejo, nas mesmas categorias que disputam espaço na gôndola. E a plataforma não é protótipo: hoje ela roda uma operação com quinze categorias e cento e vinte e três SKUs, com quatro anos comparáveis, substituindo um arquivo de onze abas que vivia em versões por e-mail. O que não muda é a conta: nenhuma fórmula nova, a lógica é a que o time do cliente já defende.</aside>
-  </section>
+  <!-- 10 · a prova -->
+  <section class="tela papel prv" data-parte="4" data-titulo="A prova" data-capitulo="4 · O time">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> O time</span></div>
+    <h2 class="anima">A prova não é um logo. <em>É o seu número batendo.</em></h2>
+    <div class="prv-g">
+      <div class="prv-term anima d1">
+        <span class="q-eb">Teste que roda a cada publicação</span>
+        <pre>$ npm run test:fidelidade
 
-  <!-- 04 · objetivo -->
-  <section class="tela lime ob" data-parte="1" data-titulo="Objetivo" data-capitulo="1 · Objetivo">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(01)</b> Objetivo</span></div>
-    <div class="ob-esq">
-      <span class="etq cheia anima">O que a plataforma resolve</span>
-      <h2 class="anima d1">Assinar o acordo do ano <em>sabendo quanto sobra.</em></h2>
-      <p class="lead anima d2">Ninguém fecha volume, preço ou verba sem ver na hora o que aquilo faz com a margem. Dos dois lados da mesa.</p>
-    </div>
-    <ol class="ob-tempos anima d2">
-      <li><i>Antes</i><b>A conta chega pronta na reunião</b><span>Cada pedido do comprador entra como cenário e sai com o número ao lado.</span></li>
-      <li><i>Durante</i><b>O plano vira acompanhamento</b><span>Mesmo arquivo, mesma conta: o que foi negociado é o que é medido mês a mês.</span></li>
-      <li><i>Depois</i><b>A negociação fica com história</b><span>Cenário salvo e registro de alteração: o acordo do ano passado continua lá para comparar.</span></li>
-    </ol>
-    <div class="ob-quem anima d3">
-      <span class="q-eb">Quem senta na mesma tela</span>
-      <ul>
-        <li><svg class="ico"><use href="#i-loja"/></svg><b>Trade de canal</b><span>A verba por cliente, com contrapartida, calendário e teto de contrato.</span></li>
-        <li><svg class="ico"><use href="#i-aperto"/></svg><b>Comercial e KAM</b><span>O pedido por SKU e o efeito dele no preço, no estoque e na margem do cliente.</span></li>
-        <li><svg class="ico"><use href="#i-etiqueta"/></svg><b>Gerência de categoria</b><span>Sortimento, inovação e espaço, com o impacto de cada mudança no mix.</span></li>
-        <li><svg class="ico"><use href="#i-grafico"/></svg><b>Liderança</b><span>O total da carteira, com o investimento das duas áreas somado em um número só.</span></li>
-      </ul>
-    </div>
-    <p class="eop anima d3"><b>Em outras palavras</b>A decisão e a conta passam a acontecer no mesmo lugar, na mesma hora.</p>
-    <aside class="roteiro" hidden>O objetivo da plataforma é um só: assinar o acordo do ano sabendo quanto sobra. Antes da reunião, cada pedido do comprador entra como cenário e sai com o número ao lado. Durante o ano, o plano vira acompanhamento, porque o que foi negociado é exatamente o que é medido. E depois, a negociação fica com história: o cenário salvo e o registro de alterações permitem comparar com o acordo do ano passado. Em outras palavras, a decisão e a conta passam a acontecer no mesmo lugar.</aside>
-  </section>
+Intervalos comparados : 60
+Chaves percorridas    : 93
+<b>Números comparados    : 1945</b>
 
-  <!-- 05 · o que ouvimos de quem negocia JBP -->
-  <section class="tela claro dor" data-parte="2" data-titulo="O que ouvimos" data-capitulo="2 · Por quê">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(02)</b> Por quê</span></div>
-    <h2 class="anima">O JBP é uma conta matemática <em>feita hoje em arquivos soltos.</em></h2>
-    <div class="dor-g anima d1">
-      <div><span class="etq">Velocidade</span><b>A carteira toda fecha em janeiro</b><p>Dezenas de clientes pré-aprovados, sazonalidade e férias no meio do caminho, e o espaço na gôndola não espera.</p></div>
-      <div><span class="etq">Dado atrasado</span><b>O sell-out chega 23 dias depois</b><p>Quando a leitura do varejo sai, o mês seguinte já está correndo. Decide-se com jornal velho.</p></div>
-      <div><span class="etq">Dispersão</span><b>Não existe um lugar com tudo</b><p>Sell-in aqui, estoque ali, sell-out do varejo em outro arquivo. Cada reunião começa caçando informação.</p></div>
-      <div><span class="etq">Duas verbas</span><b>Trade e comercial no mesmo plano</b><p>Duas áreas investem no mesmo cliente e ninguém vê o total. O duplo investimento só aparece depois.</p></div>
-      <div><span class="etq">Sortimento</span><b>Inovação entra, SKU obrigatório sai</b><p>Dezenas de lançamentos por ano disputando o mesmo espaço, e o sortimento mínimo da loja modelo se perde.</p></div>
-      <div><span class="etq">Contrapartida</span><b>Aperta-se a mão no percentual</b><p>Combina-se crescer dois dígitos, define-se o investimento, e o acordo se perde no acompanhamento tático.</p></div>
-    </div>
-    <p class="eop anima d3"><b>Em outras palavras</b>Não falta competência na conta. Falta um lugar onde ela exista inteira, a tempo de mudar a negociação.</p>
-    <p class="fonte">Pontos levantados por times de trade e comercial de indústria de bens de consumo em conversas da 75 LAB ao longo de 2026.</p>
-    <aside class="roteiro" hidden>Antes de mostrar a ferramenta, o que a gente ouve de quem negocia JBP. Primeiro, velocidade: a carteira inteira precisa fechar até o fim de janeiro, com sazonalidade e férias no meio. Segundo, dado atrasado: o sell-out do varejo chega cerca de vinte e três dias depois do fechamento, então se decide com jornal velho. Terceiro, dispersão: não existe um lugar com tudo, e cada reunião começa caçando informação. Quarto, duas verbas: trade e comercial investem no mesmo cliente e ninguém vê o total. Quinto, sortimento: dezenas de inovações por ano disputam espaço e o sortimento obrigatório se perde. E sexto, contrapartida: aperta-se a mão num percentual que depois ninguém consegue traquear no tático.</aside>
-  </section>
-
-  <!-- 06 · o custo de descobrir tarde -->
-  <section class="tela escuro cst" data-parte="2" data-titulo="O custo de descobrir tarde" data-capitulo="2 · Por quê">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(02)</b> Por quê</span></div>
-    <div class="cst-esq">
-      <h2 class="anima">O acordo é assinado em janeiro. <em>A conta fecha em dezembro.</em></h2>
-      <p class="lead anima d1">No meio desses doze meses, três coisas acontecem sem ninguém ver: desconto que virou custo, verba sem contrapartida e recomposição que nunca entrou no preço.</p>
-      <ul class="cst-l anima d2">
-        <li><svg class="ico"><use href="#i-moeda"/></svg><div><b>Verba acima do gap</b><span>Produto que recebe mais investimento do que o gap de preço justifica. Dinheiro certo no lugar errado.</span></div></li>
-        <li><svg class="ico"><use href="#i-caixa"/></svg><div><b>Estoque fora do parâmetro</b><span>Ruptura que trava o sell-out e cobertura alta que imobiliza capital, no mesmo plano.</span></div></li>
-        <li><svg class="ico"><use href="#i-alvo"/></svg><div><b>Meta sem lastro</b><span>Crescer dois dígitos sem checar se o volume cabe na loja e se o pedido sustenta a curva.</span></div></li>
-      </ul>
-    </div>
-    <div class="cst-gr anima d2">
-      <span class="q-eb">A distância que aparece no fechamento</span>
-      <svg viewBox="0 0 520 250" class="g2l" aria-label="Duas curvas: a margem negociada estável e a margem apurada se afastando mês a mês">
-        <g class="eixos"><line x1="40" y1="200" x2="500" y2="200"/><line x1="40" y1="30" x2="40" y2="200"/></g>
-        <path class="l-neg" d="M40 70 L117 70 L194 70 L271 70 L348 70 L425 70 L500 70"/>
-        <path class="l-ap" d="M40 72 L117 82 L194 98 L271 118 L348 138 L425 160 L500 176"/>
-        <g class="area"><path d="M40 70 L117 82 L194 98 L271 118 L348 138 L425 160 L500 176 L500 70 Z"/></g>
-        <g class="rot"><text x="44" y="60">Margem negociada</text><text x="300" y="196">Margem apurada</text></g>
-        <g class="mes"><text x="36" y="216">Jan</text><text x="186" y="216">Abr</text><text x="340" y="216">Ago</text><text x="482" y="216">Dez</text></g>
-      </svg>
-      <p class="g2l-nota">Ilustração do problema, sem dado de mercado: a área entre as duas curvas é o que a plataforma põe na tela no mês 1, e não no mês 12.</p>
-    </div>
-    <div class="cst-faixa anima d3"><b>Quem decide com o fechamento do mês decide com dois meses de atraso.</b><span>Fechamento mensal, mais o sell-out do varejo que chega semanas depois: quando a leitura fica pronta, a janela de correção já passou.</span></div>
-    <p class="eop anima d3"><b>Em outras palavras</b>O que falta não é cálculo. É ver o cálculo a tempo de mudar o acordo.</p>
-    <aside class="roteiro" hidden>O acordo é assinado em janeiro e a conta fecha em dezembro. No meio desses doze meses, três coisas acontecem sem ninguém ver: verba acima do gap de preço, ou seja, dinheiro certo no lugar errado; estoque fora do parâmetro, com ruptura travando o sell-out de um lado e cobertura alta imobilizando capital do outro; e meta sem lastro, aquele crescimento de dois dígitos que ninguém checou se cabe na loja. O gráfico é uma ilustração: a área entre a margem negociada e a margem apurada é exatamente o que a plataforma mostra no primeiro mês, em vez do décimo segundo.</aside>
-  </section>
-
-  <!-- 07 · a ideia -->
-  <section class="tela lime ide" data-parte="3" data-titulo="A ideia" data-capitulo="3 · A ideia">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(03)</b> A ideia</span></div>
-    <div class="ide-esq">
-      <span class="etq cheia anima">A ideia</span>
-      <h2 class="anima d1">A sua conta, <em>viva.</em></h2>
-      <p class="lead anima d2">A 75 LAB não vende sistema de prateleira. Pegamos a conta que o seu time já defende na reunião, conferimos número a número e colocamos ela de pé, sob medida, para todo mundo usar junto.</p>
-      <p class="ide-nota anima d3">Nada de licença com módulo que ninguém abre: o escopo é desenhado a partir do que você usa de verdade.</p>
-      <ul class="ide-nao anima d3"><span class="q-eb">O que a 75 LAB não faz</span>
-        <li>Não vende licença fechada com módulo que o time nunca abre</li>
-        <li>Não obriga ninguém a trocar o jeito de calcular que já funciona</li>
-        <li>Não entrega relatório bonito sem o número bater com o seu</li>
-      </ul>
-    </div>
-    <ol class="ide-pil anima d2">
-      <li><svg class="ico"><use href="#i-check"/></svg><i>01</i><b>Mesma conta</b><span>O motor replica a sua planilha célula a célula. Um teste automático compara 1.945 números a cada publicação e falha se um divergir.</span></li>
-      <li><svg class="ico"><use href="#i-mapa"/></svg><i>02</i><b>Do total ao SKU, do país ao estado</b><span>A sua hierarquia de categoria, marca e produto, com coluna por UF, porque imposto e custo de servir mudam de fronteira.</span></li>
-      <li><svg class="ico"><use href="#i-ciclo"/></svg><i>03</i><b>Cenário em minutos</b><span>Duplica, muda o que o comprador pediu, compara e salva. O acordo de ontem continua lá para confrontar.</span></li>
-    </ol>
-    <p class="eop anima d3"><b>Em outras palavras</b>A planilha continua sendo sua. O que muda é onde ela mora e quem consegue usar.</p>
-    <aside class="roteiro" hidden>A ideia é simples: a sua conta, viva. A 75 LAB não vende sistema de prateleira, com licença cheia de módulo que ninguém abre. A gente pega a conta que o seu time já defende na reunião, confere número a número e coloca de pé, sob medida. Três pilares: mesma conta, com um teste que compara mil novecentos e quarenta e cinco números a cada publicação; do total ao SKU e do país ao estado, porque imposto e custo de servir mudam de fronteira; e cenário em minutos, para você duplicar, mudar o que o comprador pediu e comparar com o acordo anterior.</aside>
-  </section>
-
-  <!-- 08 · o flow de entregáveis -->
-  <section class="tela papel flw" data-parte="4" data-titulo="O flow de entregáveis" data-capitulo="4 · Como funciona">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> Como funciona</span></div>
-    <h2 class="anima">A plataforma é o meio da esteira, <em>não o pacote inteiro.</em></h2>
-    <p class="lead anima d1">Seis entregas em sequência: cada uma existe sozinha, e cada uma deixa um material na sua mão. Você entra onde fizer sentido e para onde quiser.</p>
-    <ol class="esteira anima d2">
-      <li><i>01</i><svg class="ico"><use href="#i-olho"/></svg><b>Escuta</b><p>Imersão com trade, comercial e quem roda a planilha hoje. Mapa de dados, rituais e critérios de cliente.</p><u>Diagnóstico do JBP</u></li>
-      <li><i>02</i><svg class="ico"><use href="#i-caixa"/></svg><b>Base</b><p>Sell-in, estoque, sell-out do varejo e tabela de preços harmonizados, com nomenclatura única por SKU.</p><u>Base única e dicionário de produto</u></li>
-      <li class="hero"><i>03</i><svg class="ico"><use href="#i-grafico"/></svg><b>Plataforma</b><p>O planejador sob medida no ar: cenários, margem dos dois lados, alertas e visões separadas de trade e de vendas.</p><u>Ambiente com login por pessoa</u></li>
-      <li><i>04</i><svg class="ico"><use href="#i-aperto"/></svg><b>Negociação</b><p>A meta do cliente quebrada em SKU, mês e alavanca, com as contrapartidas que sustentam o pedido.</p><u>Playbook por cliente</u></li>
-      <li><i>05</i><svg class="ico"><use href="#i-loja"/></svg><b>Ativação</b><p>As alavancas que constroem sell-out: ponto extra, tabloide, degustação e material, com projeto executivo de produção.</p><u>Peças e executivo de PDV</u></li>
-      <li><i>06</i><svg class="ico"><use href="#i-ciclo"/></svg><b>Governança</b><p>Ritual mensal com placar do acordo, alertas revisados e a decisão do mês registrada. Depois, rollout da carteira.</p><u>Placar e reunião mensal</u></li>
-    </ol>
-    <div class="esteira-fio" aria-hidden="true"><span class="bola"></span></div>
-    <p class="eop anima d3"><b>Em outras palavras</b>Você pode comprar só a conta organizada, só a plataforma, ou a esteira inteira até a loja.</p>
-    <aside class="roteiro" hidden>Aqui está o ponto mais importante da proposta: a plataforma é o meio da esteira, não o pacote inteiro. São seis entregas em sequência. Um, escuta: imersão com trade, comercial e quem roda a planilha, que gera o diagnóstico do JBP. Dois, base: sell-in, estoque, sell-out do varejo e tabela de preços harmonizados, com nomenclatura única, que gera a base e o dicionário de produto. Três, plataforma: o planejador sob medida no ar, com visões separadas de trade e de vendas. Quatro, negociação: a meta quebrada em SKU, mês e alavanca, que gera o playbook por cliente. Cinco, ativação: as alavancas que constroem sell-out, com peças e projeto executivo de produção. Seis, governança: ritual mensal com placar e decisão registrada, e depois o rollout da carteira. Cada entrega existe sozinha: você entra onde fizer sentido.</aside>
-  </section>
-
-  <!-- 09 · entregas 1 e 2: escuta e base única -->
-  <section class="tela claro bse" data-parte="4" data-titulo="Escuta e base única" data-capitulo="4 · Como funciona">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> Entregas 01 e 02</span></div>
-    <h2 class="anima">Antes de qualquer tela, <em>a base precisa falar a mesma língua.</em></h2>
-    <div class="bse-antes anima d1">
-      <span class="q-eb">O que chega na primeira semana</span>
-      <div class="arq">
-        <div class="a1"><b>sellin_2026.xlsx</b><span>meses na linha</span></div>
-        <div class="a2"><b>estoque_filiais.xls</b><span>sem código de produto</span></div>
-        <div class="a3"><b>sellout_rede.csv</b><span>chega 23 dias depois</span></div>
-        <div class="a4"><b>tabela_precos.pdf</b><span>duas versões no e-mail</span></div>
-        <div class="a5"><b>cadastro.xlsx</b><span>iogurte 170g e 0,17kg</span></div>
+<i>✓ Motor idêntico à planilha de origem.</i></pre>
+        <p>O motor replica a planilha que o seu time já defende, célula a célula. Se um número divergir, a publicação falha e nada vai para o ar.</p>
       </div>
-    </div>
-    <div class="bse-seta anima d2" aria-hidden="true"><span>Harmonização</span><svg viewBox="0 0 120 40"><path d="M4 20h98M92 10l12 10-12 10"/></svg></div>
-    <div class="bse-dep anima d2">
-      <div class="app">
-        <div class="barra"><i></i><i></i><i></i><u>Cadastro de produtos</u></div>
-        <div class="app-main">
-          <div class="app-top"><h4>Dicionário de produto</h4><div class="sub">Memória da base: código, EAN, conversões e faixa de gôndola</div></div>
-          <div class="app-cont">
-            <table class="gd">
-              <tr><th class="esq">Produto</th><th>Código</th><th>EAN</th><th>Un/cx</th><th>Cx/pallet</th><th class="gr">Faixa de gôndola</th></tr>
-              <tr><td class="esq">Iogurte integral 170 g</td><td>10482</td><td>789…4021</td><td class="inp">24</td><td class="inp">120</td><td class="div">R$ 2,49 a 3,29</td></tr>
-              <tr><td class="esq">Iogurte grego 100 g</td><td>10517</td><td>789…4038</td><td class="inp">48</td><td class="inp">96</td><td class="div">R$ 3,79 a 4,59</td></tr>
-              <tr><td class="esq">Bebida láctea 900 g</td><td>10663</td><td>789…4112</td><td class="inp">12</td><td class="inp">80</td><td class="div">R$ 7,49 a 8,99</td></tr>
-              <tr><td class="esq">Petit suisse 320 g</td><td>10701</td><td>789…4209</td><td class="inp">16</td><td class="inp pisca">110</td><td class="div">R$ 9,90 a 11,90</td></tr>
-              <tr class="tot"><td class="esq">45 SKUs conciliados</td><td>45</td><td>45</td><td>45</td><td>43</td><td class="div">2 sem faixa</td></tr>
-            </table>
-          </div>
+      <div class="prv-lado anima d2">
+        <div class="prv-num"><b>123</b><span>SKUs, 15 categorias e 4 anos comparáveis na operação que já roda hoje</span></div>
+        <div class="prv-num"><b>0</b><span>fórmulas novas: a lógica é a que o seu time usa, conferida junto com ele</span></div>
+        <span class="q-eb">A gôndola que já trabalhamos</span>
+        <div class="logos">
+          <div><img src="assets/clientes/seara.png" alt="Seara"></div><div><img src="assets/clientes/lactalis.png" alt="Lactalis"></div><div><img src="assets/clientes/parmalat.png" alt="Parmalat"></div><div><img src="assets/clientes/3coracoes.png" alt="3 Corações"></div>
+          <div><img src="assets/clientes/hersheys.png" alt="Hershey’s"></div><div><img src="assets/clientes/unilever.png" alt="Unilever"></div><div><img src="assets/clientes/premierpet.png" alt="PremieR Pet"></div><div><img src="assets/clientes/madalena.png" alt="Madalena"></div>
         </div>
       </div>
     </div>
-    <ul class="bse-l anima d3">
-      <li><b>Conciliação por código, não por nome</b><span>O mesmo SKU escrito de cinco formas passa a ter um código, um EAN e uma conversão.</span></li>
-      <li><b>Lacuna vira pendência, não suposição</b><span>O que faltou chega como lista nominal: dois SKUs sem faixa de gôndola, não um aviso genérico.</span></li>
-      <li><b>O dado atrasado para de atrasar a decisão</b><span>O plano roda com o que já existe e o sell-out do varejo atualiza o mês quando chega, sem refazer arquivo.</span></li>
-    </ul>
-    <p class="eop anima d3"><b>Em outras palavras</b>Essa entrega vale sozinha: mesmo sem plataforma, seu time passa a discutir o mesmo número.</p>
-    <p class="fonte">Telas desenhadas para esta apresentação, com dados fictícios.</p>
-    <aside class="roteiro" hidden>Antes de qualquer tela bonita, a base precisa falar a mesma língua. Na primeira semana chega o que todo mundo tem: sell-in com os meses na linha, estoque sem código de produto, sell-out da rede que chega vinte e três dias depois, tabela de preços em duas versões e cadastro em que o mesmo item aparece como cento e setenta gramas e zero vírgula dezessete quilo. O que entregamos é o dicionário de produto: cada SKU com código, EAN, unidades por caixa, caixas por pallet e faixa de gôndola. A conciliação é por código, não por nome. E o que faltou chega como pendência nominal, não como suposição. Essa entrega vale sozinha: mesmo sem plataforma, o time passa a discutir o mesmo número.</aside>
+    <p class="eop anima d3"><b>Em outras palavras</b>A validação não é nossa. É do seu time, com a planilha aberta do lado, antes de confiar em qualquer tela.</p>
+    <p class="fonte">Saída real do teste de fidelidade do motor. Carteira 75 LAB de 2025 e 2026 em projetos de trade marketing e ponto de venda.</p>
+    <aside class="roteiro" hidden>A prova que importa aqui não é logo de cliente. É o número batendo. O motor replica a planilha que o time já defende, célula a célula, e existe um teste que compara mil novecentos e quarenta e cinco números a cada publicação: se um divergir, nada vai para o ar. Hoje isso roda numa operação com cento e vinte e três SKUs, quinze categorias e quatro anos comparáveis. E nenhuma fórmula nova foi inventada: a lógica é a do cliente, conferida junto com ele.</aside>
   </section>
 
-  <!-- 10 · entrega 3: o plano por SKU e por estado -->
-  <section class="tela claro mk mk-a" data-parte="4" data-titulo="O plano por SKU e por estado" data-capitulo="4 · Como funciona">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> Entrega 03 · a plataforma</span></div>
-    <h2 class="anima">A meta desce até o SKU <em>e abre por estado.</em></h2>
-    <div class="mk-app anima d1">
-      <div class="app">
-        <div class="barra"><i></i><i></i><i></i><u>planejador.suaempresa.com.br/sell-in</u></div>
-        <div class="app-corpo">
-          <div class="app-rail">
-            <div class="marca"><b>75</b><span>Planejador</span></div>
-            <div class="rh">Plano</div>
-            <div class="ri">Resumo executivo</div>
-            <div class="ri">Sellout e preços</div>
-            <div class="ri on">Sell-in por SKU</div>
-            <div class="ri">Estoque</div>
-            <div class="rh">Negociação</div>
-            <div class="ri">Verbas contratuais</div>
-            <div class="ri">Trade marketing</div>
-            <div class="ri">Recomposição</div>
-            <div class="rh">Resultado</div>
-            <div class="ri">Varejo</div>
-            <div class="ri">Indústria</div>
-          </div>
-          <div class="app-main">
-            <div class="app-top">
-              <h4>Sell-in: compra do cliente</h4>
-              <div class="sub">Rede nacional · plano 2027 · nível de leitura: produto (SKU)</div>
-              <div class="acoes"><span>Cenário A</span><span class="pr">Salvar</span></div>
-              <div class="kpis">
-                <div class="kpi"><span>Volume do ano</span><b>424.900 cx</b><i>+9,8% vs 2026</i></div>
-                <div class="kpi"><span>Sell-in bruto</span><b>R$ 52,4 mi</b><i>+11,2%</i></div>
-                <div class="kpi"><span>Mix de iogurtes</span><b>78,4%</b><i>do volume</i></div>
-                <div class="kpi"><span>Sortimento ativo</span><b class="ruim">41 de 45</b><i>4 SKUs obrigatórios fora</i></div>
-              </div>
-            </div>
-            <div class="app-cont">
-              <table class="gd">
-                <tr><th class="esq">Hierarquia do cliente</th><th>Jan</th><th>Fev</th><th>Mar</th><th>Abr</th><th>Mai</th><th>Jun</th><th class="gr">Total 2027</th><th class="gr">SP</th><th>MG</th><th>RJ</th><th>PR</th></tr>
-                <tr class="cab"><td class="esq"><span class="seta">▾</span>Total do cliente</td><td>31.400</td><td>30.100</td><td>33.700</td><td>32.300</td><td>34.800</td><td>33.900</td><td class="div">424.900</td><td class="div">186.9</td><td>71.4</td><td>62.2</td><td>41.8</td></tr>
-                <tr class="g1"><td class="esq"><span class="seta">▾</span>Iogurtes</td><td>24.600</td><td>23.500</td><td>26.400</td><td>25.300</td><td>27.300</td><td>26.600</td><td class="div">333.100</td><td class="div">146.6</td><td>55.9</td><td>48.7</td><td>32.8</td></tr>
-                <tr class="g2"><td class="esq"><span class="seta">▾</span>Marca líder</td><td>15.900</td><td>15.200</td><td>17.100</td><td>16.400</td><td>17.700</td><td>17.200</td><td class="div">215.600</td><td class="div">94.9</td><td>36.2</td><td>31.5</td><td>21.2</td></tr>
-                <tr class="g3"><td class="esq">Iogurte integral 170 g <span class="fx">10482</span></td><td class="inp">7.420</td><td class="inp">7.090</td><td class="inp pisca">7.980</td><td class="inp">7.650</td><td class="inp">8.260</td><td class="inp">8.030</td><td class="div">100.620</td><td class="div">44.3</td><td>16.9</td><td>14.7</td><td>9.9</td></tr>
-                <tr class="g3"><td class="esq">Iogurte grego 100 g <span class="fx">10517</span></td><td class="inp">5.180</td><td class="inp">4.950</td><td class="inp">5.570</td><td class="inp">5.340</td><td class="inp">5.770</td><td class="inp">5.610</td><td class="div">70.280</td><td class="div">30.9</td><td>11.8</td><td>10.3</td><td>6.9</td></tr>
-                <tr class="g3"><td class="esq">Petit suisse 320 g <span class="fx">10701</span></td><td class="inp">3.300</td><td class="inp">3.160</td><td class="inp">3.550</td><td class="inp">3.410</td><td class="inp">3.670</td><td class="inp">3.560</td><td class="div">44.700</td><td class="div">19.7</td><td>7.5</td><td>6.5</td><td>4.4</td></tr>
-                <tr class="g2"><td class="esq"><span class="seta">▸</span>Marca premium</td><td>8.700</td><td>8.300</td><td>9.300</td><td>8.900</td><td>9.600</td><td>9.400</td><td class="div">117.500</td><td class="div">51.7</td><td>19.7</td><td>17.2</td><td>11.6</td></tr>
-                <tr class="g1"><td class="esq"><span class="seta">▸</span>Bebidas lácteas</td><td>4.600</td><td>4.400</td><td>4.900</td><td>4.700</td><td>5.100</td><td>4.900</td><td class="div">61.300</td><td class="div">27.0</td><td>10.3</td><td>9.0</td><td>6.0</td></tr>
-                <tr class="g1"><td class="esq"><span class="seta">▸</span>Sobremesas</td><td>2.200</td><td>2.200</td><td>2.400</td><td>2.300</td><td>2.400</td><td>2.400</td><td class="div">30.500</td><td class="div">13.3</td><td>5.2</td><td>4.5</td><td>3.0</td></tr>
-                <tr class="tot"><td class="esq">Sell-in bruto (R$ mil)</td><td>3.902</td><td>3.744</td><td>4.188</td><td>4.021</td><td>4.330</td><td>4.212</td><td class="div">52.418</td><td class="div">23.1</td><td>8.8</td><td>7.7</td><td>5.2</td></tr>
-              </table>
-            </div>
-          </div>
-        </div>
-        <span class="pino p1" aria-hidden="true">1</span>
-        <span class="pino p2" aria-hidden="true">2</span>
-        <span class="pino p3" aria-hidden="true">3</span>
-      </div>
-    </div>
-    <ol class="legenda anima d2">
-      <li><b>1</b><div><i>A sua hierarquia</i>Categoria, marca e produto, do jeito que o seu sistema exporta. Ninguém monta lista nova: o drill-down vai até o SKU com código.</div></li>
-      <li><b>2</b><div><i>Coluna por estado</i>O mesmo volume com o imposto e o custo de servir de cada UF, porque o líquido muda de fronteira.</div></li>
-      <li><b>3</b><div><i>Amarelo é o que é seu</i>Célula amarela é input do time. O resto é conta, e recalcula na hora, no total e em cada estado.</div></li>
-    </ol>
-    <p class="eop anima d3"><b>Em outras palavras</b>Você negocia no detalhe e apresenta no total, sem montar outra planilha.</p>
-    <p class="fonte">Tela desenhada para esta apresentação, com dados fictícios. Colunas por estado em volume de mil caixas.</p>
-    <aside class="roteiro" hidden>Essa é a tela do plano. Primeiro: a hierarquia é a sua, categoria, marca e produto, do jeito que o seu sistema exporta, com drill-down até o SKU e o código do produto ao lado. Segundo: depois do total do ano vêm as colunas por estado, com o imposto e o custo de servir de cada UF, porque o líquido muda de fronteira. Terceiro: célula amarela é input do time, o resto é conta e recalcula na hora. Em cima, os indicadores do cenário, inclusive o sortimento ativo: quarenta e um de quarenta e cinco, com quatro SKUs obrigatórios fora da loja.</aside>
-  </section>
-
-  <!-- 11 · entrega 3: preço, recomposição e os dois lados da mesa -->
-  <section class="tela papel mk mk-b" data-parte="4" data-titulo="Preço e os dois lados" data-capitulo="4 · Como funciona">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> Entrega 03 · a plataforma</span></div>
-    <h2 class="anima">Do preço de tabela <em>ao que sobra de verdade.</em></h2>
-    <div class="mkb-esq anima d1">
-      <div class="app">
-        <div class="barra"><i></i><i></i><i></i><u>Bloco de construção do preço</u></div>
-        <div class="app-main">
-          <div class="app-top"><h4>Bloco de construção</h4><div class="sub">Cada degrau entre o preço de tabela e o que entra no caixa, em R$ por caixa</div></div>
-          <div class="app-cont">
-            <div class="wf">
-              <div class="col base" style="--h:96%"><u>123,40</u><i></i><s>Preço de tabela</s></div>
-              <div class="col" style="--h:77%;--d:19%"><u class="r">8,60</u><i class="neg"></i><i></i><s>Desconto comercial</s></div>
-              <div class="col" style="--h:50%;--d:27%"><u class="r">12,10</u><i class="neg"></i><i></i><s>Verbas contratuais</s></div>
-              <div class="col" style="--h:41%;--d:9%"><u class="r">4,20</u><i class="neg"></i><i></i><s>Trade marketing</s></div>
-              <div class="col" style="--h:29%;--d:12%"><u class="r">5,30</u><i class="neg"></i><i></i><s>Frete e custo de servir</s></div>
-              <div class="col fim" style="--h:29%"><u>93,20</u><i></i><s>Sell-in líquido</s></div>
-            </div>
-            <p class="wf-eixo">Eixo a partir de R$ 80 por caixa, para o degrau de cada desconto aparecer na tela.</p>
-            <table class="gd mt">
-              <tr><th class="esq">Recomposição de margem</th><th>Gap de preço</th><th>Verba negociada</th><th>Recomposto</th><th class="gr">Situação</th></tr>
-              <tr><td class="esq">Iogurte integral 170 g</td><td>R$ 0,41</td><td class="inp">R$ 0,38</td><td>93%</td><td class="div bom">Dentro do gap</td></tr>
-              <tr><td class="esq">Iogurte grego 100 g</td><td>R$ 0,29</td><td class="inp pisca">R$ 0,46</td><td>159%</td><td class="div ruim">Verba acima do gap</td></tr>
-              <tr><td class="esq">Petit suisse 320 g</td><td>R$ 0,88</td><td class="inp">R$ 0,22</td><td>25%</td><td class="div ruim">Gap aberto</td></tr>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="mkb-dir anima d2">
-      <div class="res var">
-        <span class="q-eb">Rentabilidade do varejo</span>
-        <b>28,7%</b>
-        <ul><li>Front margin <i>24,1%</i></li><li>Verbas recebidas <i>+4,6%</i></li></ul>
-        <p>É esse número que o comprador defende na reunião. Se a sua promoção derruba a margem dele, a tela mostra antes do pedido.</p>
-      </div>
-      <div class="res ind">
-        <span class="q-eb">Rentabilidade da indústria</span>
-        <b>19,5%</b>
-        <ul><li>Sell-in líquido <i>R$ 46,5 mi</i></li><li>Verbas <i>R$ 5,9 mi</i></li><li>Mercadoria e logística <i>R$ 31,2 mi</i></li></ul>
-        <p>É esse que o seu diretor cobra. O custo de servir de cada cliente entra na conta, mês a mês.</p>
-      </div>
-      <p class="mkb-nota"><span class="etq">Faixa de gôndola</span> Preço mínimo e máximo por SKU: se a mecânica promocional fura a faixa, a plataforma avisa antes de ir para o acordo.</p>
-    </div>
-    <p class="eop anima d3"><b>Em outras palavras</b>A conversa deixa de ser opinião contra opinião: os dois lados leem a mesma conta.</p>
-    <p class="fonte">Telas desenhadas para esta apresentação, com dados fictícios.</p>
-    <aside class="roteiro" hidden>Aqui está o coração da negociação. O bloco de construção mostra cada degrau entre o preço de tabela e o que entra no caixa: desconto comercial, verbas contratuais, trade marketing, frete e custo de servir. De cento e vinte e três reais e quarenta por caixa sobram noventa e três e vinte de sell-in líquido. Embaixo, a recomposição: quanto de gap de preço cada SKU tem e quanta verba já foi negociada. O iogurte grego está com verba cento e cinquenta e nove por cento acima do gap, ou seja, dinheiro no lugar errado, e o petit suisse está com gap aberto. À direita, os dois lados da mesa: vinte e oito e sete por cento de margem total para o varejo e dezenove e meio por cento de sobra para a indústria, já com o custo de servir dentro.</aside>
-  </section>
-
-  <!-- 12 · entrega 3: alertas, registro e papéis -->
-  <section class="tela escuro mk mk-c" data-parte="4" data-titulo="Alertas e governança" data-capitulo="4 · Como funciona">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> Entrega 03 · a plataforma</span></div>
-    <h2 class="anima">A plataforma não espera o fechamento: <em>ela dá nome aos bois.</em></h2>
-    <div class="mkc-esq anima d1">
-      <div class="app">
-        <div class="barra"><i></i><i></i><i></i><u>Resumo executivo · alertas do cenário</u></div>
-        <div class="app-main">
-          <div class="app-top"><h4>Alertas do cenário A</h4><div class="sub">Lidos a cada tecla digitada, com produto e mês nominais</div></div>
-          <div class="app-cont">
-            <div class="flags">
-              <div class="flag crit"><span class="ic">!</span><div><b>Risco de ruptura: estoque final negativo em 19 ocorrências.</b>Iogurte grego 100 g em junho, julho e agosto. Sem pedido extra, o sell-out trava e a curva do ano não fecha.</div></div>
-              <div class="flag warn"><span class="ic">↑</span><div><b>Recomposição acima do gap em 4 SKUs.</b>Iogurte grego 100 g recebe 159% do gap de preço. Verba certa, lugar errado.</div></div>
-              <div class="flag warn"><span class="ic">↑</span><div><b>Cobertura elevada: pico de 134 dias de estoque.</b>Petit suisse 320 g em março. Capital imobilizado acima do giro da loja.</div></div>
-              <div class="flag warn"><span class="ic">∑</span><div><b>Investimento somado de trade e vendas: 14,2% da receita líquida.</b>Acima do teto de contrato do cliente, que é 12,5%.</div></div>
-              <div class="flag good"><span class="ic">✓</span><div><b>Sortimento obrigatório: 41 de 45 SKUs ativos.</b>Quatro itens da loja modelo fora do plano, nominados na aba de sortimento.</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="mkc-dir anima d2">
-      <div class="app sm">
-        <div class="barra"><i></i><i></i><i></i><u>Registro de alterações</u></div>
-        <div class="app-main"><div class="app-cont">
-          <table class="gd">
-            <tr><th class="esq">Quem</th><th class="esq">O quê</th><th>De</th><th class="gr">Para</th></tr>
-            <tr><td class="esq">Trade canal</td><td class="esq">Verba grego 100 g</td><td>0,38</td><td class="div inp">0,46</td></tr>
-            <tr><td class="esq">Vendas</td><td class="esq">Volume integral 170 g</td><td>7.650</td><td class="div inp">7.980</td></tr>
-            <tr><td class="esq">Trade canal</td><td class="esq">Tabloide em maio</td><td>0</td><td class="div inp">5.000</td></tr>
-            <tr><td class="esq">Vendas</td><td class="esq">Preço regular grego</td><td>4,19</td><td class="div inp">3,99</td></tr>
-          </table>
-        </div></div>
-      </div>
-      <ul class="mkc-l">
-        <li><svg class="ico"><use href="#i-pessoas"/></svg><div><b>Acesso por papel</b><span>Trade vê a verba de trade, vendas vê a dela, a liderança vê o total. Cada cliente só aparece para quem o atende.</span></div></li>
-        <li><svg class="ico"><use href="#i-relogio"/></svg><div><b>Histórico que resolve discussão</b><span>Quem mexeu, quando e de quanto para quanto. A negociação para de depender de memória.</span></div></li>
-        <li><svg class="ico"><use href="#i-ciclo"/></svg><div><b>Cenários lado a lado</b><span>O pedido do comprador vira cenário B e fica comparável com o A, sem apagar o que já estava acordado.</span></div></li>
-      </ul>
-    </div>
-    <p class="eop anima d3"><b>Em outras palavras</b>Dá para apresentar o plano sem medo de pergunta, porque a própria tela já perguntou primeiro.</p>
-    <p class="fonte">Telas desenhadas para esta apresentação, com dados fictícios. Os alertas são os mesmos que a plataforma gera hoje em operação.</p>
-    <aside class="roteiro" hidden>Essa tela é a que mais muda a rotina. A plataforma não espera o fechamento: ela lê o cenário a cada tecla e dá nome aos bois. Risco de ruptura, estoque final negativo em dezenove ocorrências, com produto e mês nominais. Recomposição acima do gap em quatro SKUs: verba certa no lugar errado. Cobertura elevada, pico de cento e trinta e quatro dias de estoque. Investimento somado de trade e de vendas em catorze e dois por cento da receita líquida, acima do teto de contrato. E o sortimento obrigatório, quarenta e um de quarenta e cinco ativos. Ao lado, o registro de alterações: quem mexeu, quando e de quanto para quanto. E o acesso é por papel: trade vê a verba de trade, vendas vê a dela, a liderança vê o total.</aside>
-  </section>
-
-  <!-- 13 · entregas 4 e 5: playbook e ativação -->
-  <section class="tela claro atv" data-parte="4" data-titulo="Playbook e ativação" data-capitulo="4 · Como funciona">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> Entregas 04 e 05</span></div>
-    <h2 class="anima">O acordo vira um one-pager. <em>E a alavanca vira peça na loja.</em></h2>
-    <div class="atv-pb anima d1">
-      <div class="folha">
-        <div class="f-top"><b>Playbook JBP 2027</b><span>Rede nacional · conta regional Sul e Sudeste</span></div>
-        <div class="f-l"><i>Meta acordada</i><em>+10,4% em volume</em><span>acima do crescimento da companhia</span></div>
-        <div class="f-l"><i>Como chega lá</i><em>Iogurtes +12,1% · bebidas +6,0% · sobremesas +3,4%</em><span>quebra por marca, SKU e mês, com o pedido mínimo por loja</span></div>
-        <div class="f-l"><i>O que pedimos</i><em>45 SKUs de sortimento obrigatório · 2 pontos extras · 4 tabloides</em><span>com os meses definidos no calendário</span></div>
-        <div class="f-l"><i>O que damos</i><em>12,5% da receita líquida, teto de contrato</em><span>somando a verba de trade e a de vendas, sem duplicar investimento</span></div>
-        <div class="f-l"><i>Gatilho de revisão</i><em>Ruptura, cobertura acima de 90 dias ou gap de preço aberto</em><span>a plataforma acusa e a reunião do mês decide</span></div>
-      </div>
-      <span class="etq cheia selo">Um por cliente</span>
-    </div>
-    <div class="atv-al anima d2">
-      <span class="q-eb">As alavancas que constroem o sell-out</span>
-      <table class="gd alv">
-        <tr><th class="esq">Alavanca</th><th>Investimento</th><th>Uplift medido</th><th class="gr">Cabe quanto</th></tr>
-        <tr><td class="esq">Ponto extra</td><td class="inp">R$ 18.000</td><td class="bom">+21%</td><td class="div">2 por loja, 96 cx</td></tr>
-        <tr><td class="esq">Tabloide</td><td class="inp">R$ 20.000</td><td class="bom">+14%</td><td class="div">4 no ano</td></tr>
-        <tr><td class="esq">Degustação</td><td class="inp">R$ 9.000</td><td class="bom">+9%</td><td class="div">6 fins de semana</td></tr>
-        <tr><td class="esq">Material de PDV</td><td class="inp">R$ 12.000</td><td class="bom">+6%</td><td class="div">320 lojas</td></tr>
-        <tr class="tot"><td class="esq">Total do cliente</td><td>R$ 59.000</td><td>+13% médio</td><td class="div">no teto de contrato</td></tr>
-      </table>
-      <ul class="atv-l">
-        <li><svg class="ico"><use href="#i-raio"/></svg><div><b>A alavanca entra no plano como número</b><span>Digitou tabloide em maio, o sell-out sobe, o estoque cai e o sell-in se move. Não é hipótese, é a mesma conta.</span></div></li>
-        <li><svg class="ico"><use href="#i-etiqueta"/></svg><div><b>E sai da 75 LAB como peça pronta</b><span>Conceito, arte, projeto executivo de produção, orçamento e acompanhamento de fábrica. A produção é orçada por campanha.</span></div></li>
-        <li><svg class="ico"><use href="#i-olho"/></svg><div><b>E a execução volta como dado</b><span>Positivação, sortimento obrigatório e loja modelo auditados em campo, com o resultado remedindo o uplift da alavanca.</span></div></li>
-      </ul>
-    </div>
-    <p class="eop anima d3"><b>Em outras palavras</b>O peso entre volume e visibilidade deixa de ser opinião: vira parâmetro medido na própria plataforma.</p>
-    <p class="fonte">Uplift de referência de projetos de trade da 75 LAB. Cada alavanca é remedida com o sell-out do seu cliente depois da primeira execução.</p>
-    <aside class="roteiro" hidden>Duas entregas aqui. A quarta é o playbook: o acordo de cada cliente em um one-pager, com a meta, a quebra por categoria e SKU, o que pedimos de contrapartida, o que damos de investimento dentro do teto de contrato e o gatilho que obriga a revisão. A quinta é a ativação: as alavancas que constroem o sell-out, cada uma com investimento, uplift medido e quanto cabe na loja. Ponto extra, tabloide, degustação e material. Dentro da plataforma a alavanca entra como número: você digita tabloide em maio e vê o efeito no sell-out, no estoque e no sell-in. E fora dela a 75 LAB entrega a peça: conceito, arte, projeto executivo de produção e orçamento, com a produção orçada por campanha.</aside>
-  </section>
-
-  <!-- 14 · como começa: piloto com dois clientes -->
-  <section class="tela papel plt" data-parte="5" data-titulo="Como começa" data-capitulo="5 · Execução">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(05)</b> Execução</span></div>
-    <h2 class="anima">Comece por dois clientes. <em>Em quatro semanas o acordo roda na plataforma.</em></h2>
-    <p class="lead anima d1">Dois clientes de regiões diferentes, para comparar resultado entre as contas e provar o valor com número antes de pleitear orçamento para a carteira inteira.</p>
-    <ol class="crono anima d2">
-      <li><i>Semana 1</i><b>Escuta</b><p>Imersão com trade, comercial e quem roda a planilha. Mapa de dados, rituais e critérios de cliente.</p><u>Diagnóstico do JBP</u></li>
-      <li><i>Semana 2</i><b>Base e espelho</b><p>Harmonização das fontes e réplica da sua conta no motor, célula a célula, com o teste de fidelidade rodando.</p><u>Base única e motor validado</u></li>
-      <li><i>Semana 3</i><b>Validação</b><p>Seu time confere número a número com a planilha aberta do lado. Ajuste de visões de trade e de vendas.</p><u>Aceite técnico assinado</u></li>
-      <li><i>Semana 4</i><b>No ar</b><p>Login por pessoa, papéis, cenários salvos e a primeira negociação dos dois clientes simulada na plataforma.</p><u>Ambiente em produção</u></li>
-    </ol>
-    <div class="plt-pede anima d3">
-      <div><span class="q-eb">O que precisamos de você</span><ul><li>Sell-in e estoque dos últimos 24 meses</li><li>Tabela de preços vigente e o contrato dos dois clientes</li><li>A planilha que o time usa hoje</li></ul></div>
-      <div><span class="q-eb">O que você não precisa fazer</span><ul><li>Parar a negociação para implantar</li><li>Integrar sistema nenhum na primeira fase</li><li>Mudar o jeito de calcular que o time já defende</li></ul></div>
-      <div class="dep"><span class="q-eb">Depois do piloto</span><p>O rollout acrescenta cliente por cliente, usando a mesma base e o mesmo motor. Cada cliente novo é configuração, não projeto novo.</p></div>
-    </div>
-    <p class="eop anima d3"><b>Em outras palavras</b>Em um mês você tem prova, não promessa. E a prova é o número que você leva para o seu comitê.</p>
-    <p class="fonte">Cronograma de referência para dois clientes com a base disponível. O prazo final depende do volume de fontes e do nível de harmonização da base.</p>
-    <aside class="roteiro" hidden>Como a gente começa: dois clientes, de regiões diferentes, para comparar resultado entre as contas e provar valor com número antes de pedir orçamento para a carteira inteira. Semana um, escuta, com o diagnóstico do JBP. Semana dois, base e espelho: harmonizamos as fontes e replicamos a sua conta no motor, com o teste de fidelidade rodando. Semana três, validação: o seu time confere número a número, com a planilha aberta do lado, e ajustamos as visões de trade e de vendas. Semana quatro, no ar. O que precisamos de você é sell-in e estoque de vinte e quatro meses, tabela de preços, contrato dos dois clientes e a planilha atual. O que você não precisa fazer é parar a negociação, integrar sistema nenhum agora ou mudar o jeito de calcular.</aside>
-  </section>
-
-  <!-- 15 · investimento -->
-  <section class="tela claro inv" data-parte="5" data-titulo="Investimento" data-capitulo="5 · Execução">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(05)</b> Investimento</span></div>
-    <h2 class="anima">O investimento aberto, <em>para caber no orçamento que você tem.</em></h2>
+  <!-- 11 · investimento -->
+  <section class="tela claro inv" data-parte="5" data-titulo="Investimento" data-capitulo="5 · O começo">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(05)</b> O começo</span></div>
+    <h2 class="anima">Antes do preço, a pergunta: <em>quanto vale um ponto de verba no lugar certo?</em></h2>
     <div class="inv-g">
       <div class="bloco anima d1">
-        <span class="b-eb">A · Uso da plataforma</span><i class="b-per">por mês</i>
+        <span class="b-eb">Plataforma</span><i class="b-per">por mês</i>
         <ul class="linhas">
-          <li class="on"><div><b>Piloto</b><span>2 clientes JBP, 8 usuários</span></div><em>R$ 2.900</em></li>
-          <li><div><b>Operação</b><span>até 10 clientes, 20 usuários</span></div><em>R$ 6.900</em></li>
           <li><div><b>Carteira</b><span>até 45 clientes, 60 usuários</span></div><em>R$ 13.900</em></li>
+          <li><div><b>Operação</b><span>até 10 clientes, 20 usuários</span></div><em>R$ 6.900</em></li>
+          <li class="on"><div><b>Piloto</b><span>2 clientes, 8 usuários</span></div><em>R$ 2.900</em></li>
         </ul>
-        <p class="b-nota">Contrato de 12 meses, ou 6 meses no piloto. Pagamento anual antecipado tem 10% de desconto. Usuário adicional a R$ 190 por mês.</p>
+        <p class="b-nota">Contrato de 12 meses. Pagamento anual antecipado tem 10% de desconto. Usuário extra a R$ 190.</p>
       </div>
       <div class="bloco anima d2">
-        <span class="b-eb">B · Implantação</span><i class="b-per">uma vez</i>
+        <span class="b-eb">Serviços 75 LAB</span><i class="b-per">linha de projeto</i>
         <ul class="linhas">
-          <li><div><b>Escuta e diagnóstico do JBP</b><span>imersão e desenho do modelo</span></div><em>R$ 6.400</em></li>
-          <li><div><b>Base única e dicionário de produto</b><span>até 6 fontes harmonizadas</span></div><em>R$ 9.600</em></li>
-          <li><div><b>Setup sob medida</b><span>2 clientes, visões de trade e de vendas</span></div><em>R$ 12.400</em></li>
-          <li><div><b>Treinamento do time</b><span>uso, leitura dos alertas e material</span></div><em>R$ 3.800</em></li>
-          <li class="on"><div><b>Pacote do piloto</b><span>os quatro itens juntos</span></div><em>R$ 24.800</em></li>
+          <li><div><b>Base única e dicionário</b><span>até 6 fontes conciliadas</span></div><em>R$ 15.000</em></li>
+          <li><div><b>Diagnóstico do JBP</b><span>entregável que fica com você</span></div><em>R$ 9.800</em></li>
+          <li><div><b>Playbook de negociação</b><span>por cliente</span></div><em>R$ 2.400</em></li>
+          <li><div><b>Ritual mensal</b><span>leitura, decisão e registro</span></div><em>R$ 3.900</em></li>
+          <li><div><b>Ativação no PDV</b><span>criação e executivo, por campanha</span></div><em>R$ 9.800</em></li>
         </ul>
-        <p class="b-nota">Cada item pode ser contratado sozinho. A base única e o diagnóstico existem mesmo sem a plataforma.</p>
+        <p class="b-nota">Produção das peças orçada por campanha. Cada item pode ser contratado sozinho.</p>
       </div>
-      <div class="bloco anima d3">
-        <span class="b-eb">C · Entregáveis sob demanda</span><i class="b-per">por escopo</i>
-        <ul class="linhas">
-          <li><div><b>Playbook de negociação</b><span>one-pager e contrapartidas</span></div><em>R$ 2.400<small>por cliente</small></em></li>
-          <li><div><b>Ritual mensal de governança</b><span>placar, revisão de alertas e reunião</span></div><em>R$ 3.900<small>por mês</small></em></li>
-          <li><div><b>Cliente adicional no rollout</b><span>configuração, não projeto novo</span></div><em>R$ 2.400<small>por cliente</small></em></li>
-          <li><div><b>Kit de PDV por campanha</b><span>conceito, arte e executivo de produção</span></div><em>R$ 9.800<small>a partir de</small></em></li>
-          <li><div><b>Produção das peças e auditoria em loja</b><span>fábrica, logística e execução</span></div><em>orçamento<small>por campanha</small></em></li>
+      <div class="bloco destaque anima d3">
+        <span class="b-eb">O jeito de começar</span><i class="b-per">30 dias</i>
+        <div class="dst-val"><b>R$ 24.800</b><span>piloto completo com dois clientes: diagnóstico, base única e o primeiro mês de plataforma</span></div>
+        <ul class="dst-l2">
+          <li>Entra como <b>projeto</b>, não como licença</li>
+          <li>O valor é <b>creditado</b> no contrato anual se você seguir em até 30 dias</li>
+          <li>Se o critério de sucesso não for atingido, <b>não há contrato</b> e os entregáveis ficam com você</li>
         </ul>
-        <p class="b-nota">A produção é orçada por campanha porque depende de material, tiragem e número de lojas.</p>
       </div>
     </div>
-    <div class="inv-fecho anima d3">
-      <div><span class="q-eb">Piloto completo, dois clientes, seis meses</span><b>R$ 24.800 <s>+</s> 6 <s>×</s> R$ 2.900 <s>=</s> R$ 42.200</b></div>
-      <p>Para comparar: licença de plataforma de prateleira para esse tipo de controle começa na casa das centenas de milhares por ano, com módulos que o time não abre. Aqui o escopo é desenhado a partir do que você usa.</p>
-    </div>
-    <p class="fonte">Valores de referência para a carteira descrita nesta apresentação, válidos por 30 dias. A proposta formal sai com escopo fechado depois da definição dos dois clientes.</p>
-    <aside class="roteiro" hidden>O investimento é aberto em três blocos, para caber no orçamento que você tem hoje. Bloco A, uso da plataforma, por mês: piloto com dois clientes e oito usuários, dois mil e novecentos; operação até dez clientes, seis mil e novecentos; carteira até quarenta e cinco clientes, treze mil e novecentos. Bloco B, implantação, uma vez: escuta e diagnóstico, base única e dicionário de produto, setup sob medida e treinamento, que somados avulsos dariam mais, e no pacote do piloto ficam em vinte e quatro mil e oitocentos. Bloco C, entregáveis sob demanda: playbook por cliente, ritual mensal de governança, cliente adicional no rollout, kit de PDV por campanha e a produção das peças, orçada por campanha. O piloto completo de seis meses com dois clientes fecha em quarenta e dois mil e duzentos. Para comparar, licença de plataforma de prateleira para esse tipo de controle começa na casa das centenas de milhares por ano.</aside>
+    <p class="inv-anc anima d3">Para comparar: licença de plataforma de prateleira para esse tipo de controle começa na casa das centenas de milhares de reais por ano, com módulos que o time não abre. Aqui o escopo é desenhado a partir do que você usa.</p>
+    <p class="fonte">Valores de referência para a carteira descrita nesta apresentação, válidos por 30 dias. A proposta formal sai com escopo fechado depois de definidos os dois clientes.</p>
+    <aside class="roteiro" hidden>Antes do preço, uma pergunta: quanto vale, na carteira de vocês, um ponto de verba alocado no lugar certo? Porque o investimento aqui é menor que isso. A plataforma vai de treze mil e novecentos por mês na carteira inteira, até dois mil e novecentos no piloto de dois clientes. Os serviços entram como linha de projeto: base única, diagnóstico, playbook, ritual mensal e ativação no ponto de venda. E o jeito de começar é um piloto de trinta dias por vinte e quatro mil e oitocentos, que entra como projeto e não como licença, é creditado no contrato anual se vocês seguirem, e se o critério de sucesso não for atingido não existe contrato: os entregáveis ficam com vocês do mesmo jeito.</aside>
   </section>
 
-  <!-- 16 · próximo passo e institucional -->
-  <section class="tela lime fim" data-parte="5" data-titulo="Próximo passo" data-capitulo="5 · Execução">
+  <!-- 12 · risco zero: o piloto de 30 dias -->
+  <section class="tela escuro plt" data-parte="5" data-titulo="O piloto de 30 dias" data-capitulo="5 · O começo">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(05)</b> O começo</span></div>
+    <h2 class="anima">Trinta dias, dois clientes, <em>um critério combinado antes de começar.</em></h2>
+    <div class="plt-g">
+      <ol class="plt-sem anima d1">
+        <li><i>Semana 1</i><b>Escuta e base</b><span>Imersão com trade e comercial. As fontes chegam e viram base única.</span></li>
+        <li><i>Semana 2</i><b>Espelho</b><span>A sua conta replicada no motor, célula a célula, com o teste rodando.</span></li>
+        <li><i>Semana 3</i><b>Validação</b><span>Seu time confere número a número, com a planilha aberta do lado.</span></li>
+        <li><i>Semana 4</i><b>Negociação real</b><span>Os dois clientes simulados na plataforma, com cenário salvo.</span></li>
+      </ol>
+      <div class="plt-crit anima d2">
+        <div class="crit ok">
+          <span class="q-eb">Critério de sucesso</span>
+          <b>Os dois cenários fecham com a sua planilha e a reunião de negociação acontece dentro da plataforma.</b>
+          <span class="nota">Combinado por escrito antes do dia 1, com um dono de cada lado.</span>
+        </div>
+        <div class="crit nao">
+          <span class="q-eb">Critério de fracasso</span>
+          <b>Se o número não bater ou o time não usar, não existe contrato anual.</b>
+          <span class="nota">Os entregáveis do diagnóstico e da base continuam seus.</span>
+        </div>
+        <p class="plt-pede"><b>O que precisamos de você:</b> sell-in e estoque de 24 meses, tabela de preços vigente, o contrato dos dois clientes e duas horas do time por semana.</p>
+      </div>
+    </div>
+    <p class="eop anima d3"><b>Em outras palavras</b>O risco do primeiro passo é nosso. O seu risco é continuar decidindo no escuro por mais um ciclo.</p>
+    <aside class="roteiro" hidden>O começo é um piloto de trinta dias, com dois clientes, e com o critério combinado antes de começar. Semana um, escuta e base. Semana dois, espelho da sua conta no motor. Semana três, validação número a número com o seu time. Semana quatro, a negociação real dos dois clientes dentro da plataforma. O critério de sucesso é escrito antes do dia um: os dois cenários fecham com a sua planilha e a reunião acontece dentro da ferramenta. Se não bater, não existe contrato anual, e o diagnóstico e a base continuam seus. Precisamos de sell-in e estoque de vinte e quatro meses, tabela de preços, o contrato dos dois clientes e duas horas do time por semana.</aside>
+  </section>
+
+  <!-- 13 · o próximo passo, com plano de ação e dados institucionais -->
+  <section class="tela lime fim" data-parte="5" data-titulo="Próximo passo" data-capitulo="5 · O começo">
     <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div></div>
     <div class="fim-g">
       <div class="fim-esq">
         <span class="etq cheia anima">Próximo passo</span>
-        <h2 class="anima d1">Vamos rodar o seu próximo acordo <em>na plataforma?</em></h2>
-        <p class="lead anima d2">Uma demonstração de 40 minutos com a sua base de sell-in e a sua tabela de preços. Você vê a sua negociação na tela, não a de exemplo.</p>
-        <div class="acoes anima d3"><a class="botao cheio seta" href="https://wa.me/5511986765634?text=Ol%C3%A1!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20Planejador%20de%20Cen%C3%A1rios%20Comercial%20da%2075%20LAB%20e%20quero%20agendar%20a%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar a demonstração</a></div>
+        <h2 class="anima d1">Escolha os dois clientes <em>e marque a reunião de decisão.</em></h2>
+        <p class="lead anima d2">É a única coisa que precisamos para começar. O resto do caminho já está combinado abaixo, com dono e prazo dos dois lados.</p>
+        <div class="acoes anima d3"><a class="botao cheio seta" href="https://wa.me/5511986765634?text=Ol%C3%A1!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20Planejador%20de%20Cen%C3%A1rios%20Comercial%20da%2075%20LAB%20e%20quero%20definir%20os%20dois%20clientes%20do%20piloto." target="_blank" rel="noopener">Marcar a reunião</a></div>
       </div>
-      <ol class="fim-dec anima d2">
-        <li><b>Escolha dois clientes</b><span>Um de cada região, para comparar</span></li>
-        <li><b>Mande a base</b><span>Sell-in, estoque e tabela de preços</span></li>
-        <li><b>Nós preparamos antes</b><span>A demonstração já abre com os seus números</span></li>
-        <li><b>Você sai com o cenário</b><span>Salvo, comparável e seu</span></li>
-      </ol>
+      <table class="mapa anima d2">
+        <tr><th>Passo</th><th>Quem</th><th class="pz">Prazo</th></tr>
+        <tr><td>Definir os dois clientes do piloto</td><td>Você e a sua par de região</td><td class="pz">D+2</td></tr>
+        <tr><td>Proposta formal com escopo fechado</td><td>75 LAB</td><td class="pz">D+5</td></tr>
+        <tr><td>Cadastro de fornecedor e compras</td><td>Vocês, com a nossa documentação</td><td class="pz">D+10</td></tr>
+        <tr><td>Início do piloto, escuta e base</td><td>Os dois times</td><td class="pz">D+12</td></tr>
+        <tr class="dec"><td>Reunião de decisão com o número medido</td><td>Você, a liderança e a 75 LAB</td><td class="pz">D+42</td></tr>
+      </table>
     </div>
-    <div class="fim-recap anima d3"><div><span class="q-eb">A oferta de entrada</span><b>Piloto com dois clientes: R$ 24.800 de implantação e R$ 2.900 por mês</b></div><p>Proposta formal com escopo fechado em até 5 dias úteis depois de definidos os dois clientes.</p></div>
     <div class="rodape-inst anima d4">
       <div><img src="assets/logos/logo-preto.png" alt="Logo 75 LAB">Daniel Coimbra, cofundador e CEO · daniel.coimbra@75lab.com.br<br>Caique Becker, cofundador e Head de Trade · caique.becker@75lab.com.br<br>contato@75lab.com.br · 75lab.com.br · @setecincolab · (11) 98676-5634</div>
       <small>75 LAB Estratégia, Design e Produção Ltda · CNPJ 55.470.982/0001-77<br>CENU, Centro Empresarial das Nações Unidas, Torre Norte · Av. das Nações Unidas, 12.901, Brooklin, São Paulo, SP, CEP 04578-910</small>
     </div>
-    <aside class="roteiro" hidden>Fechamos onde começamos: o plano comercial sai da planilha e entra no ar. O próximo passo é uma demonstração de quarenta minutos com a sua base de sell-in e a sua tabela de preços, para você ver a sua negociação na tela, não a de exemplo. São quatro passos: escolher dois clientes, um de cada região, mandar a base, nós preparamos antes, e você sai da reunião com o cenário salvo. O botão leva direto ao nosso WhatsApp.</aside>
+    <aside class="roteiro" hidden>O próximo passo é um só: escolher os dois clientes do piloto e marcar a reunião de decisão. O resto já está combinado: proposta formal com escopo fechado em cinco dias, cadastro de fornecedor e compras em dez, início do piloto em doze e a reunião de decisão com o número medido em quarenta e dois dias. Cada linha tem dono dos dois lados.</aside>
   </section>
 
-  <ol id="fio" aria-label="Fio da história"><li data-p="1">Objetivo</li><li data-p="2">Por quê</li><li data-p="3">A ideia</li><li data-p="4">Como funciona</li><li data-p="5">Execução</li></ol>
+  <ol id="fio" aria-label="Fio da história"><li data-p="1">A virada</li><li data-p="2">O destino</li><li data-p="3">A plataforma</li><li data-p="4">O time</li><li data-p="5">O começo</li></ol>
   <div id="topoBt"><button data-sumario>Sumário</button></div>
   <div id="rodape"><div id="prog"><i></i></div><span id="cont">01 / 01</span><div class="nav"><button id="ant" aria-label="Tela anterior"><svg><use href="#i-seta"/></svg></button><button id="prox" aria-label="Próxima tela"><svg><use href="#i-seta"/></svg></button></div></div>
   <aside id="sumario" aria-label="Sumário"><button class="fechar">Fechar</button><h3>Sumário</h3><ul id="sumLista"></ul></aside>
@@ -583,6 +322,6 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
 </div></div>
 <div id="caixa" role="dialog" aria-label="Imagem ampliada"><button class="fechar">Fechar</button><img id="cxImg" alt=""></div>
 <div id="cursor"></div><div id="anel"></div>
-<script src="assets/deck.js?v=20261119104005"></script>
+<script src="assets/deck.js?v=20261119112207"></script>
 </body>
 </html>

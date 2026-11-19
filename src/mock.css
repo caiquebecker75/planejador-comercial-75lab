@@ -95,3 +95,28 @@ table.gd .fx{display:inline-block;font-family:var(--mono);font-size:7.5px;color:
 .donut .arco{stroke:#1B5E3A;stroke-dasharray:var(--d) 999;stroke-dashoffset:0;transform:rotate(-90deg);transform-origin:center;transition:stroke-dasharray 1.2s ease .4s}
 
 .wf-eixo{font-family:var(--mono);font-size:8.5px;letter-spacing:.04em;color:#7a8a90;margin-top:7px;border-top:1px dashed #cfd8d4;padding-top:5px}
+
+/* ===== print real da plataforma: moldura de janela, legenda e zoom ===== */
+.shot{position:relative;border:2px solid var(--ink);background:#fff;box-shadow:12px 12px 0 rgba(5,5,5,.16)}
+.escuro .shot{box-shadow:12px 12px 0 rgba(192,238,78,.2)}
+.shot .barra{height:24px;background:#e6eaeb;border-bottom:2px solid var(--ink);display:flex;align-items:center;gap:5px;padding:0 10px;font-family:var(--mono);font-size:9.5px;color:#5c6c72}
+.shot .barra i{width:8px;height:8px;border-radius:50%;background:#b9c2c4;font-style:normal}
+.shot .barra u{text-decoration:none;margin-left:10px;background:#fff;border:1px solid #cfd7d9;padding:1px 10px;letter-spacing:.02em}
+.shot img{width:100%;display:block}
+.shot .zoom{position:absolute;right:10px;bottom:10px;z-index:3;font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--lime);padding:5px 9px;pointer-events:none}
+.pdf .shot .zoom,.cel .shot .zoom{display:none}
+/* recorte: mostra só um pedaço da tela, ampliado */
+.corte{overflow:hidden;position:relative}
+.corte img{position:absolute;max-width:none}
+/* explorador de telas: abas que trocam o print */
+.explorador{display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:start}
+.explorador .abas-bts{display:flex;flex-direction:column;gap:0;border-bottom:0;border-left:2px solid var(--linha)}
+.escuro .explorador .abas-bts{border-color:var(--linha-cl)}
+.explorador .aba{padding:11px 14px;border-left:3px solid transparent;margin-left:-2px}
+.explorador .aba.on{background:transparent;color:inherit;border-left-color:var(--teal)}
+.escuro .explorador .aba.on{border-left-color:var(--lime);color:var(--lime);background:transparent}
+.explorador .aba::after{left:-2px;bottom:auto;top:0;width:3px;height:0}
+.explorador .aba.on.corre::after{width:3px;height:100%;transition:height var(--t) linear}
+.explorador .painel.on{display:grid}
+.explorador .leg{margin-top:12px;font-size:15px;line-height:1.4}
+.explorador .leg b{font-family:var(--titulo);font-weight:900;font-size:22px;text-transform:uppercase;display:block;line-height:1.05;margin-bottom:3px}

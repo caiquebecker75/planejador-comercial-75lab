@@ -1,0 +1,58 @@
+/* ===== celular e tablet estreito: telas empilhadas, sem escala e sem rolagem lateral ===== */
+html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:var(--paper)}
+.cel #wrap{position:static;overflow:visible;background:none}
+.cel #stage{position:static;width:auto;height:auto;margin:0;transform:none!important;overflow:visible}
+.cel .tela{position:relative;inset:auto;opacity:1;visibility:visible;transform:none;filter:none;transition:none;padding:24px 20px 34px;min-height:0;overflow:hidden}
+.cel .tela::before,.cel .grao,.cel #topoBt,.cel #rodape,.cel #cursor,.cel #anel,.cel #fala,.cel #fio,.cel .clique,.cel .forma,.cel .pino,.cel .esteira-fio{display:none!important}
+.cel .anima{opacity:1;transform:none;transition:none}
+.cel img{max-width:100%;height:auto}
+/* tudo que era posicionado no palco vira fluxo */
+.cel .tela>*,.cel .cp-txt,.cel .cp-app,.cel .cp-chips,.cel .miolo,.cel .fonte,.cel .eop,
+.cel .q-dif h2,.cel .q-dif .modelos,.cel .q-dif .pilares-q,.cel .q-dif .provas,
+.cel .q-cli h2,.cel .q-cli .lead,.cel .q-cli .logos,.cel .q-cli .fatos,
+.cel .ob-esq,.cel .ob-tempos,.cel .ob-quem,.cel .dor h2,.cel .dor-g,
+.cel .cst-esq,.cel .cst-gr,.cel .cst-faixa,.cel .ide-esq,.cel .ide-pil,
+.cel .flw h2,.cel .flw .lead,.cel .esteira,.cel .bse h2,.cel .bse-antes,.cel .bse-seta,.cel .bse-dep,.cel .bse-l,
+.cel .mk h2,.cel .mk-app,.cel .legenda,.cel .mkb-esq,.cel .mkb-dir,.cel .mkc-esq,.cel .mkc-dir,
+.cel .atv h2,.cel .atv-pb,.cel .atv-al,.cel .plt h2,.cel .plt .lead,.cel .crono,.cel .plt-pede,
+.cel .inv h2,.cel .inv-g,.cel .inv-fecho,.cel .fim-g,.cel .fim-recap,.cel .rodape-inst{
+  position:static!important;inset:auto!important;width:auto!important;max-width:100%!important;margin-left:0;margin-right:0}
+.cel .marcas{position:static;height:auto;margin-bottom:16px;flex-wrap:wrap;gap:8px}
+.cel h1{font-size:40px!important;width:auto!important;margin:12px 0 14px!important}
+.cel h2{font-size:30px!important;width:auto!important;margin:0 0 14px!important}
+.cel .lead,.cel .txt{font-size:16px;max-width:100%}
+.cel .eop,.cel .fonte{margin-top:18px}
+.cel .eop{font-size:15px}
+.cel .fonte{font-size:11px;opacity:.6}
+/* grades viram pilha */
+.cel .dor-g,.cel .esteira,.cel .crono,.cel .plt-pede,.cel .inv-g,.cel .legenda,.cel .bse-l,
+.cel .q-dif .modelos,.cel .q-dif .pilares-q,.cel .q-dif .provas,.cel .q-cli .fatos,
+.cel .cst-faixa,.cel .fim-g,.cel .fim-recap,.cel .inv-fecho,.cel .ob-quem ul{display:grid!important;grid-template-columns:1fr!important;gap:14px!important}
+.cel .q-cli .logos{grid-template-columns:repeat(3,1fr)!important}
+.cel .q-cli .logos div{height:74px}
+.cel .q-dif .seq{flex-wrap:wrap}
+.cel .esteira li,.cel .crono li{min-height:0}
+.cel .ob-tempos,.cel .ide-pil,.cel .cst-l,.cel .mkc-l,.cel .atv-l{margin-top:16px}
+.cel .legenda li div i{font-size:18px}
+/* as maquetes rolam na horizontal, sem espremer a tabela */
+.cel .app{overflow-x:auto;box-shadow:6px 6px 0 rgba(5,5,5,.14)}
+.cel .app-corpo{min-width:860px}
+.cel .app .app-main .app-cont{min-width:0}
+.cel .mkc-esq .app-corpo,.cel .bse-dep .app-corpo{min-width:0}
+.cel .mk-app,.cel .mkb-esq,.cel .bse-dep{margin-bottom:18px}
+.cel .app-top .acoes{display:none}
+.cel .kpis{flex-wrap:wrap}
+.cel .kpi{min-width:44%}
+.cel .wf{height:150px}
+.cel .bse-seta{display:none}
+.cel .bse-antes .arq>div{transform:none}
+.cel .inv-fecho b{font-size:28px}
+.cel .fim-recap b{font-size:24px}
+.cel .rodape-inst{display:block!important;border-top:2px solid rgba(5,5,5,.2);padding-top:14px;margin-top:20px}
+.cel .rodape-inst small{display:block;text-align:left;margin-top:12px;max-width:100%}
+.cel .cst-gr{margin-top:18px}
+.cel .g2l{height:220px}
+.cel .atv-pb .selo{position:static;display:inline-flex;margin-bottom:10px;transform:none}
+.cel .folha{box-shadow:6px 6px 0 rgba(5,5,5,.12)}
+.cel .cp-chips{flex-wrap:wrap;gap:8px}
+.cel .cp-chips span{font-size:9.5px;padding:6px 9px}

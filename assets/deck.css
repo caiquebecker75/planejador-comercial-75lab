@@ -484,6 +484,9 @@ table.gd .fx{display:inline-block;font-family:var(--mono);font-size:7.5px;color:
 
 /* 11 · âncora de comparação, logo abaixo dos blocos */
 .inv-anc{position:absolute;left:80px;right:80px;top:700px;font-size:16px;line-height:1.45;padding-left:16px;border-left:3px solid var(--teal);max-width:1100px}
+
+.fim-esq .acoes{display:flex;gap:12px;flex-wrap:wrap}
+.botao.resumo{font-size:12px}
 /* ===== celular e tablet estreito: telas empilhadas, sem escala e sem rolagem lateral ===== */
 html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:var(--paper)}
 .cel #wrap{position:static;overflow:visible;background:none}

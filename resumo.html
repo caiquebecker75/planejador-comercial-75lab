@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planejador de Cenários Comercial · resumo para decisão</title>
+<meta name="description" content="Uma página para levar à decisão interna: o problema, o custo, o que muda, a prova e a resposta econômica do piloto de 30 dias.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logos/logo-lime.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#050505;--paper:#F2F1E9;--lime:#C0EE4E;--teal:#01A290;--alerta:#E8412C;
+--titulo:'Big Shoulders Display',Impact,sans-serif;--corpo:'Space Grotesk',system-ui,sans-serif;--mono:'Space Mono',ui-monospace,monospace;--linha:rgba(5,5,5,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcec6;color:var(--ink);font-family:var(--corpo);padding:30px 16px;-webkit-font-smoothing:antialiased}
+.folha{width:210mm;min-height:297mm;margin:0 auto;background:var(--paper);padding:20mm 18mm 16mm;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:22px}
+header .eb{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+header img{height:16px;margin-top:4px}
+h1{font-family:var(--titulo);font-weight:900;font-size:42px;line-height:1.02;text-transform:uppercase;letter-spacing:-.02em;margin:0 0 6px}
+h1 em{font-style:normal;color:var(--teal)}
+.sub{font-size:13px;line-height:1.45;opacity:.75;max-width:150mm}
+section{margin-top:22px}
+h2{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+p{font-size:13.5px;line-height:1.55}
+ul{list-style:none;margin-top:9px;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+li{font-size:12.5px;line-height:1.4;padding-left:15px;position:relative}
+li::before{content:'';position:absolute;left:0;top:6px;width:7px;height:7px;background:var(--alerta)}
+section.muda li::before{background:var(--teal)}
+.caixa{border:2px solid var(--ink);padding:14px 16px;margin-top:10px}
+.caixa.escura{background:var(--ink);color:var(--paper)}
+.caixa.escura h2{color:var(--lime)}
+.valor{font-family:var(--titulo);font-weight:900;font-size:40px;line-height:1;color:var(--lime);margin-bottom:8px}
+.caixa.escura p{font-size:13px;opacity:.9}
+.caixa.escura b{color:var(--lime)}
+.linhas{margin-top:10px;display:grid;gap:5px}
+.linhas div{display:flex;justify-content:space-between;gap:16px;font-size:12.5px;border-bottom:1px solid rgba(242,241,233,.2);padding-bottom:4px}
+.linhas div span:last-child{font-family:var(--mono);white-space:nowrap}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+footer{margin-top:24px;border-top:2px solid var(--ink);padding-top:12px;display:flex;justify-content:space-between;gap:20px;font-size:11px;line-height:1.5}
+footer small{font-family:var(--mono);font-size:9.5px;opacity:.6;text-align:right;line-height:1.5}
+.deck{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:2px solid var(--ink);padding:7px 10px;text-decoration:none;color:inherit;margin-top:12px}
+@media print{body{background:#fff;padding:0}.folha{box-shadow:none;width:auto;min-height:0;padding:14mm}@page{size:A4;margin:0}}
+@media (max-width:760px){.folha{width:auto;padding:22px 18px}ul,.duas{grid-template-columns:1fr}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="folha">
+  <header>
+    <div><span class="eb">Resumo para decisão interna</span><br><img src="assets/logos/logo-preto.png" alt="75 LAB"></div>
+    <span class="eb">Planejador de Cenários Comercial<br>Novembro de 2026</span>
+  </header>
+
+  <h1>Fechar a carteira de JBP <em>sem decidir no escuro.</em></h1>
+  <p class="sub">Uma página para levar à liderança e a compras: o que está custando hoje, o que muda, a prova e quanto custa o primeiro passo.</p>
+
+  <section>
+    <h2>O problema e o custo</h2>
+    <p>O plano do ano é negociado em bases que não conversam: sell-in, estoque, sell-out do varejo, tabela de preços e as verbas de trade e de vendas, cada uma num arquivo. A leitura de sell-out do varejo chega cerca de 23 dias depois do fechamento do mês. A margem real do acordo só aparece no fim do ano, quando ele já foi assinado e executado.</p>
+    <ul>
+      <li>Desconto concedido que virou custo e nunca foi recomposto</li>
+      <li>Verba acima do gap de preço: dinheiro certo no lugar errado</li>
+      <li>Duas áreas investindo no mesmo cliente sem consolidação</li>
+      <li>Ruptura que trava o sell-out e derruba a curva do ano</li>
+    </ul>
+  </section>
+
+  <section class="muda">
+    <h2>O que muda</h2>
+    <p>Um ambiente único com a conta que o time já usa, calculando a margem do varejo e a sobra da indústria a cada cenário, do total ao SKU e por estado.</p>
+    <ul>
+      <li>Alertas nominais de ruptura, verba acima do gap e cobertura</li>
+      <li>Cenários salvos e comparáveis, com registro de quem mudou o quê</li>
+      <li>Visões separadas de trade e de vendas, com o total para a liderança</li>
+      <li>Base única e dicionário de produto conciliados por código</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>A prova</h2>
+    <p>O motor replica a planilha de origem <b>célula a célula</b>. Um teste automático compara <b>1.945 números</b> a cada publicação e falha se um divergir: nada vai para o ar com número diferente do que o time já defende. Hoje a plataforma roda uma operação com 123 SKUs, 15 categorias e quatro anos comparáveis.</p>
+  </section>
+
+  <div class="duas">
+    <section>
+      <h2>O que precisamos</h2>
+      <p>Sell-in e estoque dos últimos 24 meses, tabela de preços vigente, o contrato dos dois clientes escolhidos e cerca de duas horas do time por semana durante o piloto.</p>
+    </section>
+    <section>
+      <h2>Próximo passo</h2>
+      <p>Escolher os dois clientes do piloto e marcar a reunião de decisão. A proposta formal, com escopo fechado, sai em até cinco dias úteis depois dessa definição.</p>
+    </section>
+  </div>
+
+  <div class="caixa escura">
+    <h2>A resposta econômica</h2>
+    <div class="valor">R$ 24.800</div>
+    <p>Piloto completo de <b>30 dias com dois clientes</b>: diagnóstico do JBP, base única e dicionário de produto, e o primeiro mês da plataforma.</p>
+    <div class="linhas">
+      <div><span>Entra como projeto, não como licença de ferramenta</span><span>sem linha nova de software</span></div>
+      <div><span>Creditado no contrato anual se a empresa seguir em até 30 dias</span><span>crédito integral</span></div>
+      <div><span>Critério de sucesso escrito antes do primeiro dia</span><span>com dono dos dois lados</span></div>
+      <div><span>Se o critério não for atingido, não há contrato</span><span>o diagnóstico e a base ficam com vocês</span></div>
+      <div><span>Depois do piloto, plataforma a partir de</span><span>R$ 2.900 por mês</span></div>
+    </div>
+  </div>
+
+  <a class="deck" href="index.html">Ver a apresentação completa →</a>
+
+  <footer>
+    <div><b>75 LAB Estratégia, Design e Produção Ltda</b><br>Daniel Coimbra, cofundador e CEO · daniel.coimbra@75lab.com.br<br>Caique Becker, cofundador e Head de Trade · caique.becker@75lab.com.br<br>contato@75lab.com.br · 75lab.com.br · (11) 98676-5634</div>
+    <small>CNPJ 55.470.982/0001-77<br>CENU, Torre Norte · Av. das Nações Unidas, 12.901<br>Brooklin, São Paulo, SP · CEP 04578-910<br>Valores de referência válidos por 30 dias.</small>
+  </footer>
+</div>
+</body>
+</html>

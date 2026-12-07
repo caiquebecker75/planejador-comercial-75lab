@@ -363,23 +363,23 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .cx p{font-size:15.5px;line-height:1.5;opacity:.85}
 
 /* ---------- 2. ícones animados em laço (desenhados, não fontes) ---------- */
-.ia{width:62px;height:62px;flex:none;display:block;overflow:visible}
-.ia *{vector-effect:non-scaling-stroke}
-.ia .ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.ia .ch{fill:var(--real);stroke:none}
-.ia .sobe{animation:iaSobe 3.2s ease-in-out infinite}
-.ia .sobe2{animation:iaSobe 3.2s ease-in-out .4s infinite}
-.ia .sobe3{animation:iaSobe 3.2s ease-in-out .8s infinite}
-.ia .pisca-i{animation:iaPisca 2.6s ease-in-out infinite}
-.ia .roda{transform-box:view-box;transform-origin:center;animation:gira 9s linear infinite}
-.ia .pend{transform-box:view-box;transform-origin:12px 4px;animation:iaPend 3.4s ease-in-out infinite}
-.ia .corre-i{stroke-dasharray:6 7;animation:marcha 1.4s linear infinite}
-.ia .desenha{stroke-dasharray:120;stroke-dashoffset:120;animation:iaDesenha 4s ease-in-out infinite}
-@keyframes iaSobe{0%,100%{transform:translateY(0)}45%{transform:translateY(-5px)}}
-@keyframes iaPisca{0%,100%{opacity:1}50%{opacity:.25}}
-@keyframes iaPend{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.icn{width:62px;height:62px;flex:none;display:block;overflow:visible}
+.icn *{vector-effect:non-scaling-stroke}
+.icn .ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.icn .ch{fill:var(--real);stroke:none}
+.icn .sobe{animation:icnSobe 3.2s ease-in-out infinite}
+.icn .sobe2{animation:icnSobe 3.2s ease-in-out .4s infinite}
+.icn .sobe3{animation:icnSobe 3.2s ease-in-out .8s infinite}
+.icn .pisca-i{animation:icnPisca 2.6s ease-in-out infinite}
+.icn .roda{transform-box:view-box;transform-origin:center;animation:gira 9s linear infinite}
+.icn .pend{transform-box:view-box;transform-origin:12px 4px;animation:icnPend 3.4s ease-in-out infinite}
+.icn .corre-i{stroke-dasharray:6 7;animation:marcha 1.4s linear infinite}
+.icn .desenha{stroke-dasharray:120;stroke-dashoffset:120;animation:icnDesenha 4s ease-in-out infinite}
+@keyframes icnSobe{0%,100%{transform:translateY(0)}45%{transform:translateY(-5px)}}
+@keyframes icnPisca{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes icnPend{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
 @keyframes marcha{to{stroke-dashoffset:-26}}
-@keyframes iaDesenha{0%{stroke-dashoffset:120}45%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-120}}
+@keyframes icnDesenha{0%{stroke-dashoffset:120}45%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-120}}
 
 /* ---------- 3. grade de requisitos (o que um JBP precisa ter) ---------- */
 .req{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;width:100%}
@@ -390,7 +390,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .req .it::before{content:attr(data-n);z-index:2;position:absolute;right:14px;top:12px;font-family:var(--mono);font-size:11px;font-weight:700;opacity:.3}
 .req .it b{font-family:var(--titulo);font-weight:900;font-size:25px;text-transform:uppercase;line-height:1.03;letter-spacing:-.01em}
 .req .it span{font-size:14.5px;line-height:1.45;opacity:.8;margin-top:-4px}
-.req .it .ia{width:46px;height:46px}
+.req .it .icn{width:46px;height:46px}
 .req .it u{text-decoration:none;margin-top:auto;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--real)}
 
 /* ---------- 4. bloco de conexões: requisito ⟶ tela do sistema ---------- */
@@ -398,7 +398,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .conx .lado{display:flex;flex-direction:column;gap:12px}
 .conx .lin{position:relative;display:flex;align-items:center;gap:12px;border:2px solid var(--linha);background:rgba(255,255,255,.4);padding:11px 14px}
 .escuro .conx .lin{border-color:var(--linha-cl);background:rgba(255,255,255,.04)}
-.conx .lin .ia{width:30px;height:30px}
+.conx .lin .icn{width:30px;height:30px}
 .conx .lin b{font-family:var(--corpo);font-weight:700;font-size:15.5px;line-height:1.2;display:block}
 .conx .lin i{font-style:normal;display:block;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-top:3px}
 /* o fio que liga cada linha ao miolo, com pulso correndo para o centro */
@@ -424,7 +424,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 /* ---------- 5. fluxo indústria ⟷ varejo (o que é um JBP) ---------- */
 .flx{display:grid;grid-template-columns:230px 1fr 230px;gap:34px;align-items:center;width:100%}
 .flx .pol{border:3px solid currentColor;padding:24px 18px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
-.flx .pol .ia{width:72px;height:72px}
+.flx .pol .icn{width:72px;height:72px}
 .flx .pol b{font-family:var(--titulo);font-weight:900;font-size:34px;text-transform:uppercase;line-height:1}
 .flx .pol span{font-size:14px;line-height:1.4;opacity:.75}
 .flx .trilhos{display:flex;flex-direction:column;gap:14px}
@@ -444,13 +444,13 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .arq .f svg{width:38px;height:38px;display:block}
 .arq .f b{font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--ink);line-height:1.25;word-break:break-word}
 .arq .f span{font-family:var(--mono);font-size:10px;color:#8a8a8a}
-.arq .f.erro::after{content:attr(data-erro);position:absolute;right:-12px;top:-12px;z-index:4;background:var(--alerta);color:#fff;font-family:var(--mono);font-size:10px;font-weight:700;padding:4px 7px;animation:iaPisca 1.8s ease-in-out infinite}
+.arq .f.erro::after{content:attr(data-erro);position:absolute;right:-12px;top:-12px;z-index:4;background:var(--alerta);color:#fff;font-family:var(--mono);font-size:10px;font-weight:700;padding:4px 7px;animation:icnPisca 1.8s ease-in-out infinite}
 @keyframes boia{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(calc(var(--r,0deg) * -1))}}
 
 /* ---------- 7. uma base, três decisões ---------- */
 .bas{display:grid;grid-template-columns:300px 110px 1fr;gap:22px;align-items:center;width:100%}
 .bas .raiz{border:3px solid currentColor;padding:26px 22px;display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
-.bas .raiz .ia{width:70px;height:70px}
+.bas .raiz .icn{width:70px;height:70px}
 .bas .raiz b{font-family:var(--titulo);font-weight:900;font-size:40px;line-height:.98;text-transform:uppercase}
 .bas .raiz span{font-size:14.5px;line-height:1.45;opacity:.8}
 .bas .tubo{position:relative;height:230px}
@@ -460,7 +460,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .bas .saidas{display:flex;flex-direction:column;gap:14px}
 .bas .saidas .s{display:flex;align-items:center;gap:16px;border:2px solid var(--linha);background:rgba(255,255,255,.4);padding:15px 18px}
 .escuro .bas .saidas .s{border-color:var(--linha-cl);background:rgba(255,255,255,.04)}
-.bas .saidas .ia{width:38px;height:38px}
+.bas .saidas .icn{width:38px;height:38px}
 .bas .saidas b{font-family:var(--titulo);font-weight:900;font-size:26px;text-transform:uppercase;line-height:1;display:block}
 .bas .saidas span{font-size:14.5px;line-height:1.4;opacity:.8;display:block;margin-top:4px}
 
@@ -474,7 +474,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .gif .qs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .32s ease}
 .gif .qs img.on{opacity:1}
 .gif .vivo{position:absolute;left:10px;bottom:10px;z-index:5;display:flex;align-items:center;gap:7px;background:var(--ink);color:var(--lime);font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px}
-.gif .vivo::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--alerta);animation:iaPisca 1.4s ease-in-out infinite}
+.gif .vivo::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--alerta);animation:icnPisca 1.4s ease-in-out infinite}
 /* marcação sobre o quadro: posição em % do enquadramento de 1680x1000 */
 .mira{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);border:3px solid var(--lime);z-index:4;pointer-events:none;box-shadow:0 0 0 3px rgba(5,5,5,.5)}
 .mira::after{content:'';position:absolute;inset:-7px;border:2px solid var(--lime);opacity:0;animation:eco 2.4s ease-out infinite}
@@ -535,7 +535,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .sim .atalhos button{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:2px solid rgba(242,241,233,.45);padding:6px 9px;opacity:.8}
 .sim .atalhos button:hover,.sim .atalhos button.on{background:var(--lime);color:var(--ink);border-color:var(--lime);opacity:1}
 .sim-dica{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
-.sim-dica::before{content:'';width:9px;height:9px;background:var(--real);animation:iaPisca 1.6s ease-in-out infinite}
+.sim-dica::before{content:'';width:9px;height:9px;background:var(--real);animation:icnPisca 1.6s ease-in-out infinite}
 
 /* ---------- 10. linha do tempo ---------- */
 .tmp{display:grid;grid-template-columns:repeat(4,1fr);gap:0;width:100%;position:relative}
@@ -558,7 +558,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .term{background:#07080a;border:2px solid var(--linha-cl);padding:20px 22px;font-family:var(--mono);font-size:14px;line-height:1.75;color:#cfe0bb;white-space:pre-wrap;position:relative;overflow:hidden}
 .term b{color:var(--lime);font-weight:700}
 .term i{color:var(--teal-2);font-style:normal}
-.term .cur{display:inline-block;width:9px;height:15px;background:var(--lime);vertical-align:-2px;animation:iaPisca 1s steps(2) infinite}
+.term .cur{display:inline-block;width:9px;height:15px;background:var(--lime);vertical-align:-2px;animation:icnPisca 1s steps(2) infinite}
 
 /* ---------- 12. logos de arquivo desenhados ---------- */
 .lg-xls .fundo{fill:#1D6F42}.lg-xls .folha{fill:#fff}.lg-xls .txt{fill:#1D6F42;font-family:var(--corpo);font-weight:700}
@@ -637,7 +637,7 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .cam .c{position:relative;border:2px solid var(--linha);background:rgba(255,255,255,.42);padding:22px 22px 20px;display:flex;flex-direction:column;gap:13px}
 .escuro .cam .c{border-color:var(--linha-cl);background:rgba(255,255,255,.04)}
 .cam .c::before{content:attr(data-n);position:absolute;right:16px;top:12px;font-family:var(--mono);font-size:11px;font-weight:700;opacity:.3}
-.cam .c .ia{width:50px;height:50px}
+.cam .c .icn{width:50px;height:50px}
 .cam .c b{font-family:var(--titulo);font-weight:900;font-size:29px;text-transform:uppercase;line-height:1.02}
 .cam .c p{font-size:14.8px;line-height:1.46;opacity:.84}
 .cam .c .sel{margin-top:auto;display:flex;gap:7px;flex-wrap:wrap;padding-top:6px}
@@ -815,4 +815,4 @@ b [data-conta],b>span{font-size:inherit!important;color:inherit!important;letter
 .cel .soma{position:static}
 .cel .explorador{grid-template-columns:1fr}
 .cel .req .it{min-height:0}
-.cel .req .it .ia{width:40px;height:40px}
+.cel .req .it .icn{width:40px;height:40px}

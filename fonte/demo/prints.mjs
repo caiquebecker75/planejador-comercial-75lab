@@ -2,7 +2,7 @@
    produto, rola até a tabela principal e salva. */
 import { chromium } from '/Volumes/hd caique becker/Mac Caique/Projetos/ariuno-videos/node_modules/playwright/index.mjs';
 import { mkdirSync } from 'node:fs';
-const OUT = '/private/tmp/claude-501/-Users-caiquebecker/c4647bfa-3a45-4e0f-b0e8-f6799fbf91df/scratchpad/demo/shots';
+const OUT = '/private/tmp/claude-501/s/606036684544/scratchpad/shots';
 mkdirSync(OUT, { recursive: true });
 const nav = await chromium.launch({ channel: 'chrome' });
 const pg = await nav.newPage({ viewport: { width: 1680, height: 1000 }, deviceScaleFactor: 2 });
@@ -50,7 +50,7 @@ if (await abrir('Premissas')) {
 const telas = [
   ['Resumo Executivo', '01-resumo', 0, true],
   ['Sell-in', '02-sellin', 760, true],
-  ['Sellout e preços', '03-sellout-precos', 560, true],
+  ['Preços e promoção', '03-sellout-precos', 560, true],
   ['Recomposição', '04-recomposicao', 520, true],
   ['Rentabilidade do Varejo', '05-varejo', 520, true],
   ['Rentabilidade da indústria', '06-industria', 480, false],

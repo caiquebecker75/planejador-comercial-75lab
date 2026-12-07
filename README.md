@@ -1,10 +1,29 @@
-# Deck comercial · Planejador de Cenários Comercial (75 LAB)
+# Deck comercial · TRATO, plataforma de JBP (75 LAB)
 
-Apresentação em HTML, no molde dos decks da 75 LAB, para vender a plataforma
-**e** os serviços da agência em cima do tema JBP.
+Apresentação em HTML, no molde dos decks da 75 LAB, para vender a plataforma **TRATO**
+(antigo Planejador de Cenários / LAB2WIN) **e** os serviços da agência em cima do tema JBP.
 
 Ao vivo: <https://projetos.75lab.com.br/planejador-comercial-75lab/>
 Resumo de uma página: <https://projetos.75lab.com.br/planejador-comercial-75lab/resumo.html>
+
+## Versão 4 (07/12/2026): a reunião do dia 24/11 virou tela
+
+Mudanças pedidas na reunião com a Vanessa e o Daniel (gravação de 24/11/2026):
+
+- a plataforma passa a se chamar **TRATO**: nome, marca e identidade novos em todas as telas;
+- **tela 06 · planilha x sistema**: a resposta para "e o Excel que um especialista montou?",
+  com o efeito borboleta no meio (preço ⟶ sell-out ⟶ estoque ⟶ sell-in ⟶ produção ⟶ margem);
+- **tela 07 · como a base entra**: os três caminhos (você sobe pela máscara, a gente sobe,
+  ou integração por API) e a separação explícita entre planejamento e gestão (não troca o ERP);
+- **tela 14 · o mês vira rotina**: o ciclo mensal do JBP e a apresentação do mês saindo do
+  sistema, marcada com honestidade como **em desenvolvimento**;
+- **simulador (16)**: "Execução no PDV" virou **Projeto de display**, o "Playbook por cliente"
+  saiu, entrou **Analista presencial**, e a conta abre no cenário da reunião
+  (R$ 4.800 de entrada + R$ 2.900 por mês = **R$ 39.600 no ano**, contrato de 12 meses);
+- **tela 13**: o terminal de teste (back end) saiu e virou a malha de 1.945 números conferidos;
+- **front margin** passa a ser explicado na tela como *a margem da ponta do varejo*;
+- aviso de **base de demonstração** nas telas com print e no fechamento;
+- nomes das seções alinhados com o sistema: *Preços e promoção*, *Rentabilidade da indústria*.
 
 ## Versão 3 (19/11/2026): visual, não textual
 
@@ -25,7 +44,7 @@ Layout: nenhuma coordenada absoluta. Toda tela é uma coluna central que se cent
 na altura e na largura, com gap entre os blocos. É o que garante que não exista
 sobreposição e que os parágrafos respirem.
 
-## As 15 telas
+## As 18 telas
 
 | # | Tela | O que ela resolve |
 |---|------|-------------------|
@@ -34,16 +53,19 @@ sobreposição e que os parágrafos respirem.
 | 03 | As oito perguntas | o que todo JBP precisa ter |
 | 04 | Cinco arquivos, nenhuma versão | como isso vive hoje |
 | 05 | Uma base, três decisões | a virada |
-| 06 | Cada pergunta tem uma tela | o encaixe requisito ⟶ sistema |
-| 07 | Um clique por pergunta | é simples de mexer |
-| 08 | Digitou aqui, mudou ali | o recálculo ao vivo |
-| 09 | Os dois lados da mesa | o diferencial |
-| 10 | Dezesseis telas | o conjunto |
-| 11 | A prova é o seu número batendo | o teste de fidelidade |
-| 12 | A 75 LAB entra junto | os serviços |
-| 13 | Simulador de investimento | preço, mexível na frente do cliente |
-| 14 | O piloto de 30 dias | como começa, com critério de fracasso |
-| 15 | O próximo passo | plano de ação D+2 a D+42 |
+| 06 | Planilha é controle, sistema é decisão | por que não o Excel |
+| 07 | A base entra de três jeitos | quem alimenta, e o que o sistema não é |
+| 08 | Cada pergunta tem uma tela | o encaixe requisito ⟶ sistema |
+| 09 | Um clique por pergunta | é simples de mexer |
+| 10 | Digitou aqui, mudou ali | o recálculo ao vivo |
+| 11 | Os dois lados da mesa | o diferencial |
+| 12 | Dezesseis telas | o conjunto |
+| 13 | A prova é o seu número batendo | o teste de fidelidade |
+| 14 | O mês vira rotina | o ritual mensal e a apresentação exportada |
+| 15 | A 75 LAB entra junto | os serviços |
+| 16 | Simulador de investimento | preço, mexível na frente do cliente |
+| 17 | O piloto de 30 dias | como começa, com critério de fracasso |
+| 18 | O próximo passo | plano de ação D+2 a D+42 |
 
 ## Montar e conferir
 
@@ -59,11 +81,11 @@ Atalhos na apresentação: setas navegam, `M` abre o sumário, `N` mostra o rote
 ## De onde vêm as imagens
 
 Os prints e os quadros animados saíram da plataforma de verdade
-(repositório `be2win-planejador`), com a base do cliente trocada por um portfólio
+(repositório `be2win-planejador`, hoje o TRATO), com a base do cliente trocada por um portfólio
 fictício e a interface neutralizada. O passo a passo está em `fonte/demo/LEIAME.md`.
 Nenhum nome, marca ou rede real aparece.
 
 ## Valores
 
-Os números das telas 13 e 14 são **referência para dimensionar a conversa**, não proposta
+Os números das telas 16 e 17 são **referência para dimensionar a conversa**, não proposta
 formal. A proposta depende do número de clientes, de SKUs e das fontes que entram na base.

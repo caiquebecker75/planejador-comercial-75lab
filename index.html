@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>75 LAB · Planejador de Cenários Comercial</title>
-<meta name="description" content="A plataforma da 75 LAB para planejamento comercial entre indústria e varejo: volume, preço, verbas, estoque e margem dos dois lados da mesa, por SKU e por estado, em cenários que você compara antes de assinar.">
+<title>TRATO · Plataforma de JBP · 75 LAB</title>
+<meta name="description" content="TRATO, a plataforma da 75 LAB para o plano conjunto entre indústria e varejo: volume, preço, verbas, estoque e margem dos dois lados da mesa, por SKU e por estado, em cenários que você compara antes de assinar.">
 <meta name="robots" content="noindex">
-<meta name="versao" id="versaoDeck" content="20261119132156">
+<meta name="versao" id="versaoDeck" content="20261207114546">
 <script>
 (function(){var v=document.getElementById('versaoDeck').content;
 fetch('versao.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=(n||'').trim();
@@ -16,7 +16,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/deck.css?v=20261119132156">
+<link rel="stylesheet" href="assets/deck.css?v=20261207114546">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -32,7 +32,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
     <div class="forma anel" style="left:1360px;top:190px"></div>
     <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(01)</b> Plano conjunto indústria e varejo</span></div>
     <div class="tl estreita g-peq">
-      <span class="eyebrow an">Planejador de Cenários Comercial</span>
+      <span class="eyebrow an">TRATO · Plataforma de JBP da 75 LAB</span>
       <h1 class="an capa-h">O JBP não cabe<br>mais numa <em>planilha.</em></h1>
       <p class="lead an capa-l">Volume, preço, verba, estoque e a margem dos dois lados da mesa. Um lugar só, um número só, recalculado enquanto vocês conversam.</p>
       <div class="vitrine an zoom"><img src="assets/cenas/d1.jpg" alt="Tela de resumo executivo da plataforma"></div>
@@ -147,48 +147,124 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
     </div>
     <aside class="roteiro" hidden>A virada é simples de dizer e difícil de fazer: uma base só. A base do cliente entra inteira, no nível do SKU, e dela saem as três decisões que vocês levam para a mesa: preço, verba e estoque. Não é um relatório novo. É a mesma conta, com um dono e uma versão.</aside>
   </section>
+  <!-- 06 · por que não a planilha que o especialista montou -->
+  <section class="tela claro" data-titulo="Planilha é controle, sistema é decisão" data-capitulo="2 · A virada" data-parte="2">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(06)</b> A pergunta de sempre</span></div>
+    <div class="tl larga g-peq">
+      <div class="cab an"><span class="eyebrow">"E o Excel que um especialista montou pra mim?"</span><h2>Planilha é controle. <em>Sistema é decisão.</em></h2></div>
+      <div class="duelo an">
+        <div class="lad">
+          <div class="cb">
+            <svg viewBox="0 0 24 24" class="lg-xls" aria-hidden="true"><rect class="fundo" x="2" y="3" width="20" height="18"/><rect class="folha" x="10" y="7" width="9" height="10"/><path d="M10 10.3h9M10 13.7h9M13.5 7v10" stroke="#1D6F42" stroke-width="1" fill="none"/><path d="M4.4 8l4 8M8.4 8l-4 8" stroke="#fff" stroke-width="1.8" fill="none"/></svg>
+            <b>Na planilha</b><u>aceita tudo</u>
+          </div>
+          <ul>
+            <li><i>·</i><span>Aceita qualquer número, inclusive o volume que a sua fábrica não produz.</span></li>
+            <li><i>·</i><span>Você muda o preço e vai conferir o impacto aba por aba, de cabeça.</span></li>
+            <li><i>·</i><span>O limite é a sua memória: quem lembra da trava, lembra.</span></li>
+            <li><i>·</i><span>Existem cinco versões e a boa é a que alguém mandou no grupo.</span></li>
+          </ul>
+        </div>
+        <div class="cad" aria-hidden="true">
+          <em>uma mexida</em>
+          <u style="--d:0s">preço</u>
+          <u style="--d:.5s">sell-out</u>
+          <u style="--d:1s">estoque</u>
+          <u style="--d:1.5s">sell-in</u>
+          <u style="--d:2s">produção</u>
+          <u style="--d:2.5s">margem</u>
+        </div>
+        <div class="lad bom">
+          <div class="cb">
+            <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#0B0B0C"/><path d="M7 9 L20.5 22 L7 35 Z" fill="#C0EE4E"/><path d="M37 9 L23.5 22 L37 35 Z" fill="#01A290"/></svg>
+            <b>No TRATO</b><u>só o factível</u>
+          </div>
+          <ul>
+            <li><i>+</i><span>Recusa o impossível: faixa de preço, estoque e capacidade são travas do sistema.</span></li>
+            <li><i>+</i><span>Muda um número e o plano inteiro se refaz, na frente do cliente.</span></li>
+            <li><i>+</i><span>Conduz o olhar: o alerta aparece antes de você ir procurar o problema.</span></li>
+            <li><i>+</i><span>Uma versão, cenários salvos lado a lado e o registro de quem mexeu.</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="eop an"><b>Em outras palavras</b>A planilha é um ótimo lugar para guardar a conta e um lugar ruim para decidir. E quando a pessoa que a montou sai da empresa, a lógica vai com ela.</p>
+    </div>
+    <aside class="roteiro" hidden>Essa pergunta sempre vem: e o Excel que um especialista montou? A planilha aceita qualquer coisa, e é isso que faz dela um bom controle e um lugar ruim para decidir. No meio está o efeito borboleta: você mexe no preço e isso atravessa sell-out, estoque, sell-in, produção e margem. Na planilha você confere aba por aba; aqui o sistema refaz tudo e avisa o que não é factível.</aside>
+  </section>
+  <!-- 07 · como a base entra: três caminhos, e o que o sistema não é -->
+  <section class="tela papel" data-titulo="Como a base entra" data-capitulo="2 · A virada" data-parte="2">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(07)</b> Quem alimenta</span></div>
+    <div class="tl larga g-peq">
+      <div class="cab an"><span class="eyebrow">A primeira pergunta de quem vai usar: quem alimenta?</span><h2>A base entra de <em>três jeitos.</em></h2></div>
+      <div class="cam">
+        <div class="c an" data-n="01">
+          <svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><rect class="ln" x="3" y="7" width="18" height="14"/><path class="ln" d="M3 12h18M9 12v9M15 12v9"/><path class="ln sobe" d="M12 6V2M9.5 4L12 1.5L14.5 4"/></svg>
+          <b>Você<br>mesmo sobe</b>
+          <p>A plataforma entrega o modelo de carga em Excel. Seu time preenche a máscara, sobe o arquivo e a base entra inteira, no nível do SKU. Dá trabalho de cadastro do seu lado, e é o caminho mais barato.</p>
+          <div class="sel"><span class="on">incluído no plano</span><span>pronto no mesmo dia</span></div>
+        </div>
+        <div class="c an" data-n="02">
+          <svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M9 11a3.3 3.3 0 1 0 0-6.6a3.3 3.3 0 1 0 0 6.6M2.6 20c.7-3.3 3.2-5.3 6.4-5.3s5.7 2 6.4 5.3"/><path class="ln pisca-i" d="M16.5 4.6a3.3 3.3 0 0 1 0 6.3M18.4 14.6c1.8.8 3 2.5 3.4 5"/></svg>
+          <b>A gente<br>sobe pra você</b>
+          <p>Mandem as bases como elas saem do sistema de vocês. A 75 LAB concilia sell-in, sell-out, tabela, cadastro e contrato por código e EAN, e devolve a base de pé dentro da plataforma.</p>
+          <div class="sel"><span class="on">serviço · uma vez</span><span>cerca de duas semanas</span></div>
+        </div>
+        <div class="c an" data-n="03">
+          <svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M9 3v5M15 3v5M7.5 8h9v4a4.5 4.5 0 0 1-9 0V8M12 16.5V21"/><circle class="ch pisca-i" cx="12" cy="21" r="1.6"/></svg>
+          <b>Conecta no<br>seu sistema</b>
+          <p>Integração por API: o seu time de tecnologia libera a porta, a gente homologa e o dado passa a entrar sozinho. É mais burocrático e mais demorado, e é o caminho de quem quer deixar de exportar planilha.</p>
+          <div class="sel"><span class="on">projeto à parte</span><span>depende do seu TI</span></div>
+        </div>
+      </div>
+      <div class="ngest an">
+        <div><span>O que o TRATO é</span><b>O lugar onde o plano do ano é <em>decidido e defendido:</em> você digita o cenário, compara e assina.</b></div>
+        <div><span>O que ele não é</span><b>Um ERP. Ele <em>não toma o lugar do seu sistema de gestão.</em> Ele lê o que o seu sistema entrega e devolve a decisão.</b></div>
+      </div>
+    </div>
+    <aside class="roteiro" hidden>A primeira pergunta de quem vai usar é quem alimenta isso. São três caminhos: você mesmo sobe pela máscara de carga, que já vem no plano; a gente sobe por você, que é um serviço de uma vez; ou conecta no seu sistema por API, que é projeto à parte e depende do time de tecnologia do cliente. E vale dizer com clareza: isto é planejamento, não gestão. Não troca o ERP, lê o que ele entrega.</aside>
+  </section>
   <!-- 06 · bloco de conexões: cada pergunta do JBP tem uma tela -->
   <section class="tela claro" data-titulo="Cada pergunta tem uma tela" data-capitulo="3 · A plataforma" data-parte="3">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(06)</b> Requisito e tela</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(08)</b> Requisito e tela</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">As oito perguntas, uma a uma</span><h2>Nenhuma resposta mora <em>fora do sistema.</em></h2></div>
       <div class="conx an">
         <div class="lado esq">
           <div class="lin" style="--d:0s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><rect class="ln" x="3" y="4" width="18" height="16"/><path class="ln" d="M3 9h18"/><rect class="ch sobe" x="5.5" y="13" width="3" height="5"/><rect class="ch sobe2" x="10.5" y="11" width="3" height="7"/><rect class="ch sobe3" x="15.5" y="14.5" width="3" height="3.5"/></svg><div><b>Quanto vende</b><i>Telas: Sell-in e Sell-out</i></div></div>
-          <div class="lin" style="--d:.3s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M3 12V4h8l10 10l-8 8L3 12"/><circle class="ch pisca-i" cx="7.4" cy="7.4" r="1.7"/></svg><div><b>A que preço</b><i>Tela: Sellout e preços</i></div></div>
+          <div class="lin" style="--d:.3s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M3 12V4h8l10 10l-8 8L3 12"/><circle class="ch pisca-i" cx="7.4" cy="7.4" r="1.7"/></svg><div><b>A que preço</b><i>Tela: Preços e promoção</i></div></div>
           <div class="lin" style="--d:.6s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M6 18L18 6"/><circle class="ln" cx="7.6" cy="7.6" r="3"/><circle class="ch sobe" cx="16.4" cy="16.4" r="3"/></svg><div><b>Com qual verba</b><i>Tela: Verbas contratuais</i></div></div>
           <div class="lin" style="--d:.9s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><rect class="ln" x="3" y="5" width="18" height="16"/><path class="ln" d="M3 10h18M8 3v4M16 3v4"/><rect class="ch sobe" x="6" y="13" width="3.2" height="3.2"/><rect class="ch sobe3" x="14" y="13" width="3.2" height="3.2"/></svg><div><b>Fazendo o quê</b><i>Tela: Trade marketing</i></div></div>
         </div>
         <div class="meio">
           <img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB">
-          <div class="nm">Planejador<br>de Cenários</div>
+          <div class="nm">TRATO</div>
           <div class="mini"><img src="assets/cenas/d1.jpg" alt="Resumo executivo da plataforma"></div>
           <div class="sb">Uma base, 16 telas,<br>cenários comparáveis</div>
         </div>
         <div class="lado dir">
           <div class="lin" style="--d:.15s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M3 20h18"/><rect class="ln" x="4" y="11" width="5" height="9"/><rect class="ch" x="15" y="6" width="5" height="14"/><path class="ln corre-i" d="M9.6 9h5"/></svg><div><b>Quem paga o gap</b><i>Tela: Recomposição</i></div></div>
           <div class="lin" style="--d:.45s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M3 7l9-4l9 4v10l-9 4l-9-4V7M3 7l9 4l9-4M12 11v10"/><circle class="ch pisca-i" cx="12" cy="11.4" r="1.5"/></svg><div><b>Com qual estoque</b><i>Telas: Estoque e Logística</i></div></div>
-          <div class="lin" style="--d:.75s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln sobe" d="M4 9h13M14 6l3 3l-3 3"/><path class="ln sobe3" d="M20 16H7M10 13l-3 3l3 3"/></svg><div><b>Sobrando quanto</b><i>Telas: Rentabilidade do varejo e da indústria</i></div></div>
+          <div class="lin" style="--d:.75s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln sobe" d="M4 9h13M14 6l3 3l-3 3"/><path class="ln sobe3" d="M20 16H7M10 13l-3 3l3 3"/></svg><div><b>Sobrando quanto</b><i>Telas: as duas rentabilidades</i></div></div>
           <div class="lin" style="--d:1.05s"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><circle class="ln" cx="12" cy="12" r="9"/><path class="ln roda" d="M12 12V6.5"/><path class="ln" d="M12 12l3.6 2.1"/></svg><div><b>Combinado quando</b><i>Cenários salvos e Registro de alterações</i></div></div>
         </div>
       </div>
       <p class="eop an"><b>Em outras palavras</b>O sistema não foi desenhado a partir de telas bonitas. Foi desenhado a partir das perguntas que a sua reunião faz.</p>
     </div>
-    <aside class="roteiro" hidden>Aqui está o encaixe. Cada uma das oito perguntas tem uma tela com nome e endereço dentro da plataforma. Quanto vende, sell-in e sell-out. A que preço, sellout e preços. Com qual verba, verbas contratuais. Fazendo o quê, trade marketing. Quem paga o gap, recomposição. Com qual estoque, estoque e logística. Sobrando quanto, as duas rentabilidades. Combinado quando, cenários salvos e registro de alterações.</aside>
+    <aside class="roteiro" hidden>Aqui está o encaixe. Cada uma das oito perguntas tem uma tela com nome e endereço dentro da plataforma. Quanto vende, sell-in e sell-out. A que preço, preços e promoção. Com qual verba, verbas contratuais. Fazendo o quê, trade marketing. Quem paga o gap, recomposição. Com qual estoque, estoque e logística. Sobrando quanto, as duas rentabilidades. Combinado quando, cenários salvos e registro de alterações.</aside>
   </section>
   <!-- 07 · é simples de mexer: um clique por pergunta (quadros reais) -->
   <section class="tela papel" data-titulo="Simples de mexer" data-capitulo="3 · A plataforma" data-parte="3">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(07)</b> Como se usa</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(09)</b> Como se usa</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">Completo por dentro, simples por fora</span><h2>Um clique por pergunta. <em>Sem treinamento de três dias.</em></h2></div>
       <div class="gif-par">
         <div class="gif an zoom" data-gif>
-          <div class="barra"><i></i><i></i><i></i><u>planejador.75lab.com.br</u></div>
+          <div class="barra"><i></i><i></i><i></i><u>trato.75lab.com.br</u></div>
           <div class="qs">
-            <img src="assets/cenas/d1.jpg" alt="Resumo executivo" data-t="2600" data-pt="7% 32.5%" data-clique="1">
-            <img src="assets/cenas/d2.jpg" alt="Sellout e preços" data-t="2600" data-pt="7% 65.5%" data-clique="1">
-            <img src="assets/cenas/d3.jpg" alt="Rentabilidade do varejo" data-t="2600" data-pt="7% 93%" data-clique="1">
-            <img src="assets/cenas/d4.jpg" alt="Dashboards" data-t="2600" data-pt="7% 35.5%" data-clique="1">
+            <img src="assets/cenas/d1.jpg" alt="Resumo executivo" data-t="2600" data-pt="7% 31.8%" data-clique="1">
+            <img src="assets/cenas/d2.jpg" alt="Preços e promoção" data-t="2600" data-pt="7% 65%" data-clique="1">
+            <img src="assets/cenas/d3.jpg" alt="Rentabilidade do varejo" data-t="2600" data-pt="7% 96.5%" data-clique="1">
+            <img src="assets/cenas/d4.jpg" alt="Dashboards" data-t="2600" data-pt="7% 35.1%" data-clique="1">
             <div class="ponteiro"><svg viewBox="0 0 24 24"><path d="M5 2l14 10.5l-6.2.6l3.4 7.2l-3 1.4l-3.4-7.2L5 19z" fill="#fff" stroke="#050505" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
           </div>
           <span class="vivo">Telas reais do sistema</span>
@@ -196,7 +272,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
         <div class="gif-leg an de-dir">
           <ol class="pss">
             <li data-q="0"><b>1</b><div>O plano inteiro em uma tela<i>Resumo executivo</i></div></li>
-            <li data-q="1"><b>2</b><div>Onde o plano é digitado, SKU a SKU<i>Sellout e preços</i></div></li>
+            <li data-q="1"><b>2</b><div>Onde o plano é digitado, SKU a SKU<i>Preços e promoção</i></div></li>
             <li data-q="2"><b>3</b><div>O que sobra para o seu cliente<i>Rentabilidade do varejo</i></div></li>
             <li data-q="3"><b>4</b><div>O que vai para a reunião<i>Dashboards</i></div></li>
           </ol>
@@ -204,23 +280,24 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
         </div>
       </div>
     </div>
+    <p class="fonte an">Base de demonstração: produtos, preços e números são fictícios.</p>
     <aside class="roteiro" hidden>Complexo por dentro não significa difícil por fora. A trilha da esquerda é o índice do JBP: resumo, onde se digita, o que sobra para o cliente e o que vai para a reunião. Um clique por pergunta.</aside>
   </section>
   <!-- 08 · digitou aqui, mudou ali: recálculo em quadros reais -->
   <section class="tela escuro" data-titulo="Um número muda, o plano se refaz" data-capitulo="3 · A plataforma" data-parte="3">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(08)</b> Ao vivo na reunião</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(10)</b> Ao vivo na reunião</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">Gravado na plataforma, sem montagem</span><h2>Digitou aqui. <em>Mudou ali.</em> Na frente do cliente.</h2></div>
       <div class="gif-par">
         <div class="gif an zoom" data-gif>
-          <div class="barra"><i></i><i></i><i></i><u>planejador.75lab.com.br</u></div>
+          <div class="barra"><i></i><i></i><i></i><u>trato.75lab.com.br</u></div>
           <div class="qs">
             <img src="assets/cenas/a1.jpg" alt="Tabela de preço regular por SKU" data-t="2400">
             <img src="assets/cenas/a2.jpg" alt="Célula de preço selecionada" data-t="2000">
             <img src="assets/cenas/a4.jpg" alt="Plano recalculado depois do novo preço" data-t="3400">
-            <i class="mira" style="--x:44.9%;--y:48.7%;--w:4.9%;--h:2.7%"><b>preço de março</b></i>
-            <i class="mira tz abaixo" style="--x:14.4%;--y:8.4%;--w:25.1%;--h:7.6%"><b>receita e margem do ano</b></i>
-            <div class="lupa" style="--lw:440px;--lh:86px;--liw:1672px;--lx:-242px;--ly:-84px">
+            <i class="mira" style="--x:45.2%;--y:48.6%;--w:5%;--h:2.9%"><b>preço de março</b></i>
+            <i class="mira tz abaixo" style="--x:15.2%;--y:7.6%;--w:25.9%;--h:9.4%"><b>receita e margem do ano</b></i>
+            <div class="lupa" style="--lw:442px;--lh:90px;--liw:1680px;--lx:-256px;--ly:-77px">
               <img src="assets/cenas/a1.jpg" alt=""><img src="assets/cenas/a2.jpg" alt=""><img src="assets/cenas/a4.jpg" alt="">
               <b>ano inteiro</b>
             </div>
@@ -237,11 +314,12 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
         </div>
       </div>
     </div>
+    <p class="fonte an">Base de demonstração: produtos, preços e números são fictícios.</p>
     <aside class="roteiro" hidden>Esta é a cena que vende sozinha na reunião. O preço de um SKU num mês muda, e receita, margem do varejo, verba e estoque se refazem no mesmo segundo. Nenhum número é digitado duas vezes, porque todas as telas leem a mesma base.</aside>
   </section>
   <!-- 09 · os dois lados da mesa, na mesma conta -->
   <section class="tela claro" data-titulo="Os dois lados da mesa" data-capitulo="3 · A plataforma" data-parte="3">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(09)</b> O diferencial</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(11)</b> O diferencial</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">A conta que a reunião nunca tem aberta</span><h2>A margem do cliente <em>e a sua,</em> na mesma tela.</h2></div>
       <div class="par2">
@@ -252,11 +330,11 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
               <img src="assets/cenas/b1.jpg" alt="Recomposição sem verba" data-t="2400">
               <img src="assets/cenas/b2.jpg" alt="Campo de verba selecionado" data-t="1900">
               <img src="assets/cenas/b4.jpg" alt="Gap de margem recomposto" data-t="3200">
-              <i class="mira" style="--x:44.9%;--y:48.6%;--w:4.9%;--h:2.7%"><b>verba negociada</b></i>
+              <i class="mira" style="--x:45.2%;--y:48.5%;--w:5%;--h:2.9%"><b>verba negociada</b></i>
             </div>
             <span class="vivo">Quem paga o gap</span>
           </div>
-          <figcaption><b>Lado do varejo</b>Preço de gôndola, front margin, gap contra a margem objetivo e a verba que recompõe, SKU a SKU. A coluna de verba nasce zerada: só entra o que vocês realmente vão recompor.</figcaption>
+          <figcaption><b>Lado do varejo</b>Preço de gôndola, <em>front margin</em> (a margem da ponta do varejo, antes das verbas), gap contra a margem objetivo e a verba que recompõe, SKU a SKU. A coluna de verba nasce zerada: só entra o que vocês realmente vão recompor.</figcaption>
         </figure>
         <figure class="an de-dir">
           <div class="gif">
@@ -269,17 +347,18 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
       </div>
       <p class="eop an"><b>Em outras palavras</b>Dá para dizer na reunião quanto o cliente ganha com o acordo. É o que separa negociar de brigar por desconto.</p>
     </div>
-    <aside class="roteiro" hidden>Este é o diferencial. A maioria das ferramentas mostra um lado. Aqui estão os dois: à esquerda o varejo, com preço de gôndola, front margin, gap e a verba que recompõe; à direita a indústria, com sell-in líquido, verbas, custo de mercadoria e custo de servir. Dá para dizer na reunião quanto o cliente ganha com o acordo.</aside>
+    <p class="fonte an">Base de demonstração: produtos, preços e números são fictícios.</p>
+    <aside class="roteiro" hidden>Este é o diferencial. A maioria das ferramentas mostra um lado. Aqui estão os dois: à esquerda o varejo, com preço de gôndola, front margin, que é a margem da ponta do varejo, gap e a verba que recompõe; à direita a indústria, com sell-in líquido, verbas, custo de mercadoria e custo de servir. Dá para dizer na reunião quanto o cliente ganha com o acordo.</aside>
   </section>
   <!-- 10 · o sistema inteiro: 16 telas -->
   <section class="tela papel" data-titulo="Dezesseis telas, nenhuma planilha" data-capitulo="3 · A plataforma" data-parte="3">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(10)</b> O conjunto</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(12)</b> O conjunto</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">Tudo que existe hoje, rodando</span><h2>Dezesseis telas. <em>Nenhuma planilha anexa.</em></h2></div>
       <div class="tira">
         <div class="t an"><img src="assets/shots/01-resumo.jpg" alt="Resumo executivo" data-amplia="assets/shots/01-resumo.jpg"><b>Resumo executivo</b></div>
         <div class="t an"><img src="assets/shots/02-sellin.jpg" alt="Sell-in" data-amplia="assets/shots/02-sellin.jpg"><b>Sell-in por SKU e estado</b></div>
-        <div class="t an"><img src="assets/shots/03-sellout-precos.jpg" alt="Sellout e preços" data-amplia="assets/shots/03-sellout-precos.jpg"><b>Sellout e preços</b><i>digita</i></div>
+        <div class="t an"><img src="assets/shots/03-sellout-precos.jpg" alt="Preços e promoção" data-amplia="assets/shots/03-sellout-precos.jpg"><b>Preços e promoção</b><i>digita</i></div>
         <div class="t an"><img src="assets/shots/04-recomposicao.jpg" alt="Recomposição" data-amplia="assets/shots/04-recomposicao.jpg"><b>Recomposição</b><i>digita</i></div>
         <div class="t an"><img src="assets/shots/12-verbas.jpg" alt="Verbas contratuais" data-amplia="assets/shots/12-verbas.jpg"><b>Verbas contratuais</b><i>digita</i></div>
         <div class="t an"><img src="assets/shots/13-trade.jpg" alt="Trade marketing" data-amplia="assets/shots/13-trade.jpg"><b>Trade marketing</b><i>digita</i></div>
@@ -288,44 +367,81 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
       </div>
       <p class="eop an"><b>E ainda</b>Premissas, drivers de crescimento, cadastro de produtos, logística e nível de serviço, as duas rentabilidades e o registro de alterações. Clique em qualquer tela para ver de perto.</p>
     </div>
+    <p class="fonte an">Base de demonstração: produtos, preços e números são fictícios.</p>
     <aside class="roteiro" hidden>Este é o conjunto. Dezesseis telas, oito delas aqui. As marcadas com digita são as que recebem o plano; o resto é consequência. E não existe planilha anexa: o que está na tela é o que vale.</aside>
   </section>
-  <!-- 11 · a prova: o motor conferido contra a planilha do cliente -->
+  <!-- 11 · a prova: o motor conferido número a número contra a planilha do cliente -->
   <section class="tela escuro" data-titulo="A prova é o seu número batendo" data-capitulo="3 · A plataforma" data-parte="3">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(11)</b> A prova</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(13)</b> A prova</span></div>
     <div class="tl g-peq">
       <div class="cab an"><span class="eyebrow">Antes de confiar em qualquer tela</span><h2>A prova não é um logo. <em>É o seu número batendo.</em></h2></div>
       <div class="prova-g">
-        <div class="term an de-esq">$ npm run test:fidelidade
-
-Intervalos comparados : <i>60</i>
-Chaves percorridas    : <i>93</i>
-<b>Números comparados    : 1.945</b>
-
-<b>✓ Motor idêntico à planilha de origem.</b><span class="cur"></span></div>
+        <div class="an de-esq">
+          <div class="malha" data-malha="1945" aria-hidden="true"></div>
+          <p class="malha-leg">cada quadrado é um número que o TRATO calcula e compara com a planilha de origem. Todos os <b>1.945</b> bateram na última publicação. <b class="zero">Nenhum</b> divergiu.</p>
+        </div>
         <div class="an de-dir prova-lado">
           <div class="prv-n">
-            <div class="n"><b><span data-conta="1945">1945</span></b><span>números conferidos a cada publicação: se um divergir, nada vai para o ar</span></div>
+            <div class="n"><b><span data-conta="1945">1945</span></b><span>números conferidos a cada publicação: se um divergir, a versão não vai para o ar</span></div>
             <div class="n"><b><span data-conta="123">123</span></b><span>SKUs e 15 categorias na operação que já roda hoje</span></div>
-            <div class="n"><b>0</b><span>fórmula nova: a lógica é a do seu time, conferida junto com ele</span></div>
+            <div class="n"><b>0</b><span>fórmula inventada: a conta é a do seu time, conferida junto com ele</span></div>
           </div>
-          <p class="txt">O motor replica a planilha que o seu time já defende, célula a célula. A validação não é nossa: é de quem assina o número, com a planilha aberta do lado.</p>
+          <p class="txt">O motor repete a planilha que o seu time já defende, célula a célula, inclusive as manias dela. Quem valida não somos nós: é quem assina o número, com a planilha aberta do lado.</p>
         </div>
       </div>
     </div>
-    <p class="fonte an">Saída real do teste automático de fidelidade do motor de cálculo.</p>
-    <aside class="roteiro" hidden>A prova que importa não é logo de cliente, é o número batendo. O motor replica a planilha que o time já defende, célula a célula, e um teste automático compara mil novecentos e quarenta e cinco números a cada publicação. Se um divergir, nada vai para o ar.</aside>
+    <p class="fonte an">Conferência automática do motor de cálculo contra a planilha de origem, rodada a cada publicação.</p>
+    <aside class="roteiro" hidden>A prova que importa não é logo de cliente, é o número batendo. O motor repete a planilha que o time já defende, célula a célula, e uma conferência automática compara mil novecentos e quarenta e cinco números a cada publicação. Se um divergir, a versão não vai para o ar.</aside>
+  </section>
+  <!-- 14 · o mês vira ritual, e a apresentação sai do sistema -->
+  <section class="tela papel" data-titulo="O mês vira ritual" data-capitulo="3 · A plataforma" data-parte="3">
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(14)</b> O ciclo do mês</span></div>
+    <div class="tl larga g-peq">
+      <div class="cab an"><span class="eyebrow">Depois que o plano fecha</span><h2>O JBP não acaba na assinatura. <em>Vira rotina.</em></h2></div>
+      <div class="rit">
+        <div class="ciclo an zoom">
+          <svg class="orb" viewBox="0 0 520 470" aria-hidden="true">
+            <path class="tr" d="M80 235 A 180 150 0 0 1 440 235 A 180 150 0 0 1 80 235"/>
+            <circle class="pt" r="6"><animateMotion dur="9s" repeatCount="indefinite" path="M80 235 A 180 150 0 0 1 440 235 A 180 150 0 0 1 80 235"/></circle>
+          </svg>
+          <div class="nuc"><b>O mês</b><span>o ciclo que o JBP pede</span></div>
+          <div class="no" style="--ax:25%;--ay:17%"><i>Antes da reunião</i><b>O cenário fica pronto</b><span>o realizado entra, o plano se ajusta e as alternativas ficam salvas</span></div>
+          <div class="no" style="--ax:75%;--ay:17%"><i>Na reunião</i><b>A decisão sai na tela</b><span>muda o número na frente do cliente e lê a margem dos dois lados</span></div>
+          <div class="no" style="--ax:75%;--ay:83%"><i>Depois</i><b>O combinado fica escrito</b><span>cenário publicado e registro de quem mexeu, quando e de quanto para quanto</span></div>
+          <div class="no" style="--ax:25%;--ay:83%"><i>No mês seguinte</i><b>O desvio aparece sozinho</b><span>o alerta mostra onde o acordo não aconteceu: distribuição, preço ou verba</span></div>
+        </div>
+        <div class="aprs an de-dir">
+          <div class="mk">
+            <div class="tp">
+              <svg viewBox="0 0 24 24" class="lg-ppt" aria-hidden="true"><rect class="fundo" x="3" y="2" width="18" height="20"/><text x="12" y="15.5" text-anchor="middle" fill="#fff" font-family="Space Grotesk,sans-serif" font-size="6.4" font-weight="700">PPT</text></svg>
+              <span>Apresentação do mês</span><u>em desenvolvimento</u>
+            </div>
+            <div class="cp">
+              <h5>JBP 2027 · fechamento de março</h5>
+              <div><b>Crescimento acordado</b><span>+R$ 8,4 mi</span></div>
+              <div><b>Margem do varejo</b><span>41,6%</span></div>
+              <div class="gr"><b>Receita mês a mês</b><i style="--d:0s;--h:46%"></i><i style="--d:.18s;--h:62%"></i><i style="--d:.36s;--h:54%"></i><i style="--d:.54s;--h:78%"></i><i style="--d:.72s;--h:66%"></i><i style="--d:.9s;--h:88%"></i><i style="--d:1.08s;--h:72%"></i><i style="--d:1.26s;--h:96%"></i></div>
+              <div><b>Alertas do mês</b><span>3 abertos</span></div>
+              <div><b>Decisões a tomar</b><span>2</span></div>
+            </div>
+          </div>
+          <p class="txt"><b>Ainda não existe, e é o próximo item do roteiro.</b> Hoje a reunião de fechamento é montada à mão: alguém passa dois dias copiando número de planilha para slide. Como o plano inteiro já mora na plataforma, a apresentação do mês pode sair dela, no template de vocês.</p>
+        </div>
+      </div>
+    </div>
+    <p class="fonte an">A apresentação exportada está em desenvolvimento. Todo o resto desta tela já roda hoje.</p>
+    <aside class="roteiro" hidden>Depois que o plano fecha, o JBP vira ritual de mês. Antes da reunião o cenário fica pronto, na reunião a decisão sai na tela, depois o combinado fica escrito e no mês seguinte o desvio aparece sozinho. E tem uma coisa que ainda não existe, mas é o próximo item do roteiro: a apresentação do mês saindo do sistema, no template do cliente, porque hoje alguém passa dois dias copiando número de planilha para slide.</aside>
   </section>
   <!-- 12 · a 75 LAB: a metade que é gente -->
   <section class="tela claro" data-titulo="A 75 LAB entra junto" data-capitulo="4 · O time" data-parte="4">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(12)</b> Quem entra junto</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(15)</b> Quem entra junto</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">Software é metade do resultado</span><h2>A plataforma não negocia sozinha. <em>A 75 LAB entra junto.</em></h2></div>
       <div class="req srv4">
         <div class="it an" data-n="A"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><circle class="ln" cx="11" cy="11" r="7"/><path class="ln corre-i" d="M16 16l5 5"/><circle class="ch pisca-i" cx="11" cy="11" r="2.6"/></svg><b>Diagnóstico</b><span>lemos a base do cliente e mostramos onde a margem escapa hoje</span><u>Uma vez · início</u></div>
         <div class="it an" data-n="B"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><ellipse class="ln" cx="12" cy="6" rx="8" ry="3"/><path class="ln" d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><b>Base única</b><span>sell-in, sell-out, tabela, contrato e cadastro conciliados por código e EAN</span><u>Uma vez · é seu</u></div>
-        <div class="it an" data-n="C"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5M4 19a2 2 0 0 1 2-2h13"/><path class="ln pisca-i" d="M8 7.5h7M8 10.5h5"/></svg><b>Playbook do cliente</b><span>meta quebrada em SKU e mês, contrapartidas e calendário, em uma página</span><u>Por cliente</u></div>
-        <div class="it an" data-n="D"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18"/><rect class="ch sobe" x="8.5" y="13" width="7" height="7"/></svg><b>Execução no PDV</b><span>ponto extra, display, tabloide e material, com projeto executivo de produção</span><u>Por campanha</u></div>
+        <div class="it an" data-n="C"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M9 11a3.3 3.3 0 1 0 0-6.6a3.3 3.3 0 1 0 0 6.6M2.6 20c.7-3.3 3.2-5.3 6.4-5.3s5.7 2 6.4 5.3"/><path class="ln pisca-i" d="M16.5 4.6a3.3 3.3 0 0 1 0 6.3M18.4 14.6c1.8.8 3 2.5 3.4 5"/></svg><b>Gente na operação</b><span>treinamento do time, o ritual mensal que lê o número e, se precisar, um analista um dia por semana com vocês</span><u>Mensal</u></div>
+        <div class="it an" data-n="D"><svg class="ia" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18"/><rect class="ch sobe" x="8.5" y="13" width="7" height="7"/></svg><b>Projeto de display</b><span>display, ponto extra e tabloide: desenho, executivo de produção e arte. A produção é cotada à parte</span><u>Por projeto</u></div>
       </div>
       <div class="provas an">
         <div><b><span data-conta="15">15</span> anos</b><span>nos dois lados do balcão: varejo e indústria</span></div>
@@ -337,50 +453,50 @@ Chaves percorridas    : <i>93</i>
         <div><img src="assets/clientes/hersheys.png" alt="Hershey’s"></div><div><img src="assets/clientes/unilever.png" alt="Unilever"></div><div><img src="assets/clientes/premierpet.png" alt="PremieR Pet"></div><div><img src="assets/clientes/madalena.png" alt="Madalena"></div>
       </div>
     </div>
-    <aside class="roteiro" hidden>Software é metade do resultado. A outra metade é gente que já sentou nos dois lados do balcão. Quatro frentes: diagnóstico, base única, playbook por cliente e execução no ponto de venda. Quinze anos, mais de quinze mil pontos de venda positivados, noventa e cinco por cento dos projetos aprovados.</aside>
+    <aside class="roteiro" hidden>Software é metade do resultado. A outra metade é gente que já sentou nos dois lados do balcão. Quatro frentes: diagnóstico, base única, gente dentro da operação e projeto de display. Quinze anos, mais de quinze mil pontos de venda positivados, noventa e cinco por cento dos projetos aprovados.</aside>
   </section>
   <!-- 13 · simulador de investimento: o cliente monta o pacote na tela -->
   <section class="tela papel" data-titulo="Simulador de investimento" data-capitulo="5 · O começo" data-parte="5">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(13)</b> Investimento</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(16)</b> Investimento</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">Clique para incluir ou tirar</span><h2>Monte o pacote <em>na sua frente.</em></h2></div>
       <div class="sim an" data-sim>
         <div class="col">
-          <span class="ct">A plataforma · escolha uma faixa</span>
-          <button class="it" data-id="p1" data-grupo="plano" data-tipo="mes" data-valor="2900"><span class="mk">✓</span><span><b>Piloto</b><i>1 cliente, até 3 usuários</i></span><em>2.900<s>por mês</s></em></button>
-          <button class="it on" data-id="p2" data-grupo="plano" data-tipo="mes" data-valor="6900"><span class="mk">✓</span><span><b>Operação</b><i>até 5 clientes, time inteiro</i></span><em>6.900<s>por mês</s></em></button>
+          <span class="ct">O TRATO · escolha uma faixa</span>
+          <button class="it on" data-id="p1" data-grupo="plano" data-tipo="mes" data-valor="2900"><span class="mk">✓</span><span><b>Piloto</b><i>1 cliente, até 3 usuários</i></span><em>2.900<s>por mês</s></em></button>
+          <button class="it" data-id="p2" data-grupo="plano" data-tipo="mes" data-valor="6900"><span class="mk">✓</span><span><b>Operação</b><i>até 5 clientes, time inteiro</i></span><em>6.900<s>por mês</s></em></button>
           <button class="it" data-id="p3" data-grupo="plano" data-tipo="mes" data-valor="13900"><span class="mk">✓</span><span><b>Carteira</b><i>clientes à vontade, master e perfis</i></span><em>13.900<s>por mês</s></em></button>
           <span class="ct" style="margin-top:8px">Começo · uma vez só</span>
-          <button class="it on" data-id="s1" data-tipo="uma" data-valor="9800"><span class="mk">✓</span><span><b>Diagnóstico comercial</b><i>onde a margem escapa hoje, com a sua base</i></span><em>9.800<s>uma vez</s></em></button>
-          <button class="it on" data-id="s2" data-tipo="uma" data-valor="15000"><span class="mk">✓</span><span><b>Base única</b><i>sell-in, sell-out, tabela e contrato conciliados</i></span><em>15.000<s>uma vez</s></em></button>
+          <button class="it on" data-id="s5" data-tipo="uma" data-valor="4800"><span class="mk">✓</span><span><b>Treinamento do time</b><i>duas turmas, gravadas, com a sua base</i></span><em>4.800<s>uma vez</s></em></button>
+          <button class="it" data-id="s2" data-tipo="uma" data-valor="15000"><span class="mk">✓</span><span><b>Base única</b><i>a gente sobe sell-in, sell-out, tabela e contrato</i></span><em>15.000<s>uma vez</s></em></button>
+          <button class="it" data-id="s1" data-tipo="uma" data-valor="9800"><span class="mk">✓</span><span><b>Diagnóstico comercial</b><i>onde a margem escapa hoje, com a sua base</i></span><em>9.800<s>uma vez</s></em></button>
         </div>
         <div class="col">
           <span class="ct">O time da 75 LAB · opcional</span>
-          <button class="it" data-id="s3" data-tipo="uma" data-valor="2400"><span class="mk">✓</span><span><b>Playbook por cliente</b><i>meta por SKU, contrapartidas e calendário</i></span><em>2.400<s>por cliente</s></em></button>
           <button class="it" data-id="s4" data-tipo="mes" data-valor="3900"><span class="mk">✓</span><span><b>Ritual de pilotagem</b><i>a reunião mensal que lê o número e decide</i></span><em>3.900<s>por mês</s></em></button>
-          <button class="it" data-id="s5" data-tipo="uma" data-valor="4800"><span class="mk">✓</span><span><b>Treinamento do time</b><i>duas turmas, gravadas, com a sua base</i></span><em>4.800<s>uma vez</s></em></button>
-          <button class="it" data-id="s6" data-tipo="uma" data-valor="9800"><span class="mk">✓</span><span><b>Execução no PDV</b><i>display, tabloide e material, com executivo</i></span><em>9.800<s>a partir de</s></em></button>
+          <button class="it" data-id="s7" data-tipo="mes" data-valor="6900"><span class="mk">✓</span><span><b>Analista presencial</b><i>um dia por semana no seu time, sobe base e senta junto</i></span><em>6.900<s>por mês</s></em></button>
+          <button class="it" data-id="s6" data-tipo="uma" data-valor="9800"><span class="mk">✓</span><span><b>Projeto de display</b><i>desenho, executivo e arte para o material ir pra produção</i></span><em>9.800<s>a partir de</s></em></button>
           <p class="sim-dica">Clique nos itens: a conta muda na hora</p>
         </div>
         <div class="soma">
           <div class="atalhos">
             <button data-itens="p1 s1 s2">Piloto de 30 dias</button>
-            <button data-itens="p2 s2 s3 s4">Operação</button>
-            <button data-itens="p3 s1 s2 s3 s4">Carteira inteira</button>
+            <button data-itens="p2 s2 s4 s5">Operação</button>
+            <button data-itens="p3 s1 s2 s4 s5 s7">Carteira inteira</button>
           </div>
-          <div class="ln gr"><span>Entrada, uma vez</span><b data-uma>R$ 0</b></div>
-          <div class="ln"><span>Mensal, enquanto durar</span><b data-mes>R$ 0</b></div>
-          <div class="ln ano"><span>Total do ano 1</span><b data-ano>R$ 0</b></div>
-          <p class="obs"><b data-lista>0 itens escolhidos</b>. No piloto de 30 dias o primeiro mês da plataforma não é cobrado, e o que você investir no diagnóstico e na base entra como crédito no contrato anual.</p>
+          <div class="ln gr"><span>Entrada, uma vez só</span><b data-uma>R$ 0</b></div>
+          <div class="ln"><span>Mensal, todo mês</span><b data-mes>R$ 0</b></div>
+          <div class="ln ano"><span>Total do ano · contrato de 12 meses</span><b data-ano>R$ 0</b></div>
+          <p class="obs"><b data-lista>0 itens escolhidos</b>. O contrato é de 12 meses porque o JBP é anual: fecha, roda o ano e é medido no fim. A entrada você paga uma vez só; o mensal segue enquanto o plano roda. No piloto de 30 dias o primeiro mês da plataforma não é cobrado.</p>
         </div>
       </div>
     </div>
     <p class="fonte an">Valores de referência para dimensionar a conversa. A proposta formal depende do número de clientes, de SKUs e das fontes de dados que entram na base.</p>
-    <aside class="roteiro" hidden>Este slide é para ser mexido na frente do cliente. Escolha a faixa da plataforma, inclua ou tire serviços e a conta muda na hora: entrada uma vez, mensal e o total do ano um. Os atalhos de cima montam os três pacotes mais comuns.</aside>
+    <aside class="roteiro" hidden>Este slide é para ser mexido na frente do cliente. Já abre no cenário mais comum: Piloto de um cliente a 2.900 por mês mais o treinamento do time, 4.800 uma vez só, o que dá 39.600 no ano. Daí você inclui ou tira e a conta muda na hora.</aside>
   </section>
   <!-- 14 · o piloto de 30 dias, com critério de sucesso e de fracasso -->
   <section class="tela escuro" data-titulo="O piloto de 30 dias" data-capitulo="5 · O começo" data-parte="5">
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(14)</b> Como começa</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-lime.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(17)</b> Como começa</span></div>
     <div class="tl larga g-peq">
       <div class="cab an"><span class="eyebrow">Sem licença anual para descobrir se funciona</span><h2>Trinta dias, <em>um cliente de verdade,</em> o seu número.</h2></div>
       <div class="tmp an">
@@ -400,7 +516,7 @@ Chaves percorridas    : <i>93</i>
   <!-- 15 · o próximo passo -->
   <section class="tela claro cap" data-titulo="O próximo passo" data-capitulo="5 · O começo" data-parte="5">
     <div class="forma circ" style="left:1230px;top:120px"></div>
-    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(15)</b> O próximo passo</span></div>
+    <div class="marcas"><div class="par"><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(18)</b> O próximo passo</span></div>
     <div class="tl g-peq">
       <div class="cab an"><span class="eyebrow">O que acontece quando esta conversa acabar</span><h2>Começa com uma base. <em>Em dois dias.</em></h2></div>
       <div class="passo-g">
@@ -413,7 +529,7 @@ Chaves percorridas    : <i>93</i>
         <div class="an de-dir passo-lado">
           <p class="lead">O próximo passo não é comprar. É escolher um cliente e deixar a base falar.</p>
           <div class="acoes">
-            <a class="botao cheio seta" href="mailto:marketing@75lab.com.br?subject=Planejador%20de%20Cen%C3%A1rios%20Comercial">Marcar a demonstração</a>
+            <a class="botao cheio seta" href="mailto:marketing@75lab.com.br?subject=TRATO%20%C2%B7%20plataforma%20de%20JBP">Marcar a demonstração</a>
             <a class="botao seta" href="resumo.html" target="_blank" rel="noopener">Resumo de uma página</a>
           </div>
           <div class="inst">
@@ -423,7 +539,7 @@ Chaves percorridas    : <i>93</i>
         </div>
       </div>
     </div>
-    <p class="fonte an">Prazos contados em dias corridos a partir da entrega da base. Valores de referência: a proposta formal sai depois do diagnóstico.</p>
+    <p class="fonte an">As telas desta apresentação saem do sistema rodando sobre uma base de demonstração: produtos, preços, verbas e resultados são fictícios e estão aqui para mostrar como a plataforma funciona. O JBP de vocês é montado com as variáveis de vocês, e o que não fizer sentido sai. Prazos em dias corridos a partir da entrega da base; a proposta formal sai depois do diagnóstico.</p>
     <aside class="roteiro" hidden>O próximo passo não é comprar. É escolher um cliente e mandar a base: em dois dias ela está conosco, em sete devolvemos o diagnóstico, em vinte e um o cenário está rodando com o número de vocês e em quarenta e dois existe uma decisão para tomar, com os entregáveis já na mão de vocês de qualquer forma.</aside>
   </section>
 
@@ -438,6 +554,6 @@ Chaves percorridas    : <i>93</i>
 </div></div>
 <div id="caixa" role="dialog" aria-label="Imagem ampliada"><button class="fechar">Fechar</button><img id="cxImg" alt=""></div>
 <div id="cursor"></div><div id="anel"></div>
-<script src="assets/deck.js?v=20261119132156"></script>
+<script src="assets/deck.js?v=20261207114546"></script>
 </body>
 </html>

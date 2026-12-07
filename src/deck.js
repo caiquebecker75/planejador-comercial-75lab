@@ -119,9 +119,18 @@
     history.replaceState(null,'','#'+(n+1));mostrarFala();marcaFio(t);
   }
   function marcaFio(t){const p=+(t.dataset.parte||0);$$('#fio li').forEach(li=>{const k=+li.dataset.p;li.classList.toggle('on',k===p);li.classList.toggle('feito',k<p);});$('#fio').classList.toggle('some',!p);}
+  /* malha de conferência: um quadrado por número conferido (tela 11) */
+  $$('[data-malha]').forEach(m=>{
+    const n=+m.dataset.malha||0;let h='';
+    for(let i=0;i<n;i++)h+='<i style="animation-delay:'+(i*0.0011).toFixed(3)+'s"></i>';
+    m.innerHTML=h;
+  });
+  function acendeMalha(t){t.querySelectorAll('[data-malha] i').forEach(i=>{i.style.animationName='none';void i.offsetWidth;i.style.animationName='acende';});}
+
   function entra(t){
     t.classList.remove('visivel');t.classList.add('ativa');
     t.querySelectorAll('[data-conta]').forEach(el=>{if(!el.closest('.painel'))contar(el);});
+    acendeMalha(t);
     iniciaTimers(t);
     gifs.forEach(x=>{if(t.contains(x.g))x.liga();else x.desliga();});
   }

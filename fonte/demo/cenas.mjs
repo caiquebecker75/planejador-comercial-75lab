@@ -3,7 +3,7 @@
    Todos os quadros saem em 1680x1000, para as marcações do deck caírem no lugar. */
 import { chromium } from '/Volumes/hd caique becker/Mac Caique/Projetos/ariuno-videos/node_modules/playwright/index.mjs';
 import { mkdirSync, writeFileSync } from 'node:fs';
-const OUT = process.env.OUT || '/private/tmp/claude-501/-Users-caiquebecker/c4647bfa-3a45-4e0f-b0e8-f6799fbf91df/scratchpad/cenas';
+const OUT = process.env.OUT || '/private/tmp/claude-501/s/606036684544/scratchpad/cenas';
 mkdirSync(OUT, { recursive: true });
 const geo = {};
 
@@ -71,7 +71,7 @@ const editar = async (filtro, pular) => {
 const limpaAlvo = () => pg.evaluate(() => document.querySelectorAll('[data-alvo]').forEach((e) => e.removeAttribute('data-alvo')));
 
 /* ---------------- cena A: digitou o preço, o plano recalculou ---------------- */
-if (await abrir('Sellout e preços')) {
+if (await abrir('Preços e promoção')) {
   await produtos();
   await mapear('sellout');
   const alvo = await editar('pre\u00e7o regular', 2);
@@ -136,7 +136,7 @@ if (await abrir('Premissas')) {
 if (await abrir('Resumo Executivo')) { await rolar(0); await espera(1600); await tirar('c2'); }
 
 /* ---------------- cena D: navegar é um clique ---------------- */
-for (const [sec, arq] of [['Resumo Executivo', 'd1'], ['Sellout e preços', 'd2'], ['Rentabilidade do Varejo', 'd3'], ['Dashboards', 'd4']]) {
+for (const [sec, arq] of [['Resumo Executivo', 'd1'], ['Preços e promoção', 'd2'], ['Rentabilidade do Varejo', 'd3'], ['Dashboards', 'd4']]) {
   if (await abrir(sec)) { await rolar(0); await espera(1200); await tirar(arq); }
 }
 
